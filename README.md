@@ -118,17 +118,9 @@ flowchart LR
 ```text
 MML/
 ├── Dataset/                         # Raw & augmented images, MSC-1.0 audio corpus, ASI/UNESCO text corpus
-├── MonumentLens_AI_V2/              # Primary production system (v2.0)
-│   ├── backend/                     # FastAPI server, services, schemas, and inference API
-│   ├── frontend/                    # React 18 + TypeScript + Vite web application
-│   ├── notebooks/                   # 16-notebook ML lifecycle (01 through 16 + 08A)
-│   ├── scripts/                     # Training, GAN evaluation, open-set calibration & benchmarking scripts
-│   ├── tests/                       # End-to-end backend & master scenario tests
-│   ├── outputs/                     # Trained checkpoints, embeddings, figures, synthetic images & logs
-│   ├── docs/                        # Design system & responsive UI screenshots
-│   └── launch_app.bat               # One-click Windows launcher
+├── notebooks/                       # 16-notebook ML lifecycle (01 through 16 + 08A)
+├── launch_app.bat                   # One-click Windows launcher
 ├── MonumentLens_Report/             # Final project report PDFs & presentation decks
-├── PROJECT_PROGRESS.md              # Master execution log across all 5 phases & 16 notebooks
 └── README.md                        # Repository documentation
 ```
 
