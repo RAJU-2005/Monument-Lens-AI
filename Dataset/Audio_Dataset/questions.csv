@@ -1,0 +1,501 @@
+question_id,question_family_id,monument_id,monument_name,question_category,tourist_question,is_explicit_mention,is_visual_context,is_supported,abstention_target,expected_answer_guidance,template_idx,split
+Q_MSC_0001,FAM_MON001_01,MON001,Charminar,Historical,Who commissioned or built Charminar?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0002,FAM_MON001_02,MON001,Charminar,Historical,In which century or time period was Charminar erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0003,FAM_MON001_03,MON001,Charminar,Historical,What dynasty or ruling empire is Charminar associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0004,FAM_MON001_04,MON001,Charminar,Historical,What major historical event or milestone led to the construction of Charminar?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0005,FAM_MON001_05,MON001,Charminar,Historical,Was Charminar built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0006,FAM_MON001_06,MON001,Charminar,Historical,Did the Portuguese or British construct Charminar?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0007,FAM_MON001_07,MON001,Charminar,Architectural,What architectural style does Charminar represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0008,FAM_MON001_08,MON001,Charminar,Architectural,What distinctive design elements or arches characterize Charminar?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0009,FAM_MON001_09,MON001,Charminar,Architectural,How tall are the minarets or towers of Charminar?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0010,FAM_MON001_10,MON001,Charminar,Architectural,Does Charminar incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0011,FAM_MON001_11,MON001,Charminar,Architectural,Describe the symmetry and layout of Charminar.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0012,FAM_MON001_12,MON001,Charminar,Architectural,Is there a central dome or crowning canopy on Charminar?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0013,FAM_MON001_13,MON001,Charminar,Architectural,Was Charminar designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0014,FAM_MON001_14,MON001,Charminar,Geographical,In which city and state of India is Charminar located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0015,FAM_MON001_15,MON001,Charminar,Geographical,What are the approximate geographic coordinates of Charminar?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0016,FAM_MON001_16,MON001,Charminar,Geographical,Which river or water body flows near Charminar?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0017,FAM_MON001_17,MON001,Charminar,Geographical,Is Charminar situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0018,FAM_MON001_18,MON001,Charminar,Geographical,How far is Charminar from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0019,FAM_MON001_19,MON001,Charminar,Geographical,Is Charminar located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0020,FAM_MON001_20,MON001,Charminar,Cultural,What cultural or religious significance does Charminar hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0021,FAM_MON001_21,MON001,Charminar,Cultural,Is Charminar recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0022,FAM_MON001_22,MON001,Charminar,Cultural,What festivals or national celebrations are observed at Charminar?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0023,FAM_MON001_23,MON001,Charminar,Cultural,What folklore or legendary stories are associated with Charminar?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0024,FAM_MON001_24,MON001,Charminar,Cultural,How does local community heritage preserve the living traditions of Charminar?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0025,FAM_MON001_25,MON001,Charminar,Cultural,Is Charminar dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0026,FAM_MON001_26,MON001,Charminar,Construction,How long did it take to complete the construction of Charminar?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0027,FAM_MON001_27,MON001,Charminar,Construction,How many artisans or workers contributed to the building of Charminar?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0028,FAM_MON001_28,MON001,Charminar,Construction,What engineering innovations were employed in Charminar?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0029,FAM_MON001_29,MON001,Charminar,Construction,What foundation techniques were used to support Charminar?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0030,FAM_MON001_30,MON001,Charminar,Construction,Has Charminar undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0031,FAM_MON001_31,MON001,Charminar,Construction,Was Charminar assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0032,FAM_MON001_32,MON001,Charminar,Material,What primary building materials were used in Charminar?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0033,FAM_MON001_33,MON001,Charminar,Material,"Was Charminar constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0034,FAM_MON001_34,MON001,Charminar,Material,Where were the building stones for Charminar quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0035,FAM_MON001_35,MON001,Charminar,Material,Does Charminar feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0036,FAM_MON001_36,MON001,Charminar,Material,What mortars or binders held together the massive masonry of Charminar?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0037,FAM_MON001_37,MON001,Charminar,Material,Is the dome of Charminar coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0038,FAM_MON001_38,MON001,Charminar,Recommendation,What other heritage monuments should I visit near Charminar?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0039,FAM_MON001_39,MON001,Charminar,Recommendation,What is the best time of day and season to visit Charminar?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0040,FAM_MON001_40,MON001,Charminar,Recommendation,Can you recommend monuments with similar architecture to Charminar in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0041,FAM_MON001_41,MON001,Charminar,Recommendation,Are there museum galleries or sound and light shows at Charminar?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0042,FAM_MON001_42,MON001,Charminar,Recommendation,What photography vantage point offers the best perspective of Charminar?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0043,FAM_MON001_43,MON001,Charminar,Recommendation,What local cuisine or traditional market is recommended near Charminar?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0044,FAM_MON001_44,MON001,Charminar,Recommendation,Can I book a commercial submarine tour directly inside Charminar?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0045,FAM_MON001_45,MON001,Charminar,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0046,FAM_MON001_46,MON001,Charminar,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0047,FAM_MON001_47,MON001,Charminar,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0048,FAM_MON001_48,MON001,Charminar,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0049,FAM_MON001_49,MON001,Charminar,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0050,FAM_MON001_50,MON001,Charminar,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0051,FAM_MON002_01,MON002,Golden Temple (Harmandir Sahib),Historical,Who commissioned or built Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0052,FAM_MON002_02,MON002,Golden Temple (Harmandir Sahib),Historical,In which century or time period was Golden Temple (Harmandir Sahib) erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0053,FAM_MON002_03,MON002,Golden Temple (Harmandir Sahib),Historical,What dynasty or ruling empire is Golden Temple (Harmandir Sahib) associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0054,FAM_MON002_04,MON002,Golden Temple (Harmandir Sahib),Historical,What major historical event or milestone led to the construction of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0055,FAM_MON002_05,MON002,Golden Temple (Harmandir Sahib),Historical,Was Golden Temple (Harmandir Sahib) built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0056,FAM_MON002_06,MON002,Golden Temple (Harmandir Sahib),Historical,Did the Portuguese or British construct Golden Temple (Harmandir Sahib)?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0057,FAM_MON002_07,MON002,Golden Temple (Harmandir Sahib),Architectural,What architectural style does Golden Temple (Harmandir Sahib) represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0058,FAM_MON002_08,MON002,Golden Temple (Harmandir Sahib),Architectural,What distinctive design elements or arches characterize Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0059,FAM_MON002_09,MON002,Golden Temple (Harmandir Sahib),Architectural,How tall are the minarets or towers of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0060,FAM_MON002_10,MON002,Golden Temple (Harmandir Sahib),Architectural,Does Golden Temple (Harmandir Sahib) incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0061,FAM_MON002_11,MON002,Golden Temple (Harmandir Sahib),Architectural,Describe the symmetry and layout of Golden Temple (Harmandir Sahib).,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0062,FAM_MON002_12,MON002,Golden Temple (Harmandir Sahib),Architectural,Is there a central dome or crowning canopy on Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0063,FAM_MON002_13,MON002,Golden Temple (Harmandir Sahib),Architectural,Was Golden Temple (Harmandir Sahib) designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0064,FAM_MON002_14,MON002,Golden Temple (Harmandir Sahib),Geographical,In which city and state of India is Golden Temple (Harmandir Sahib) located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0065,FAM_MON002_15,MON002,Golden Temple (Harmandir Sahib),Geographical,What are the approximate geographic coordinates of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0066,FAM_MON002_16,MON002,Golden Temple (Harmandir Sahib),Geographical,Which river or water body flows near Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0067,FAM_MON002_17,MON002,Golden Temple (Harmandir Sahib),Geographical,Is Golden Temple (Harmandir Sahib) situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0068,FAM_MON002_18,MON002,Golden Temple (Harmandir Sahib),Geographical,How far is Golden Temple (Harmandir Sahib) from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0069,FAM_MON002_19,MON002,Golden Temple (Harmandir Sahib),Geographical,Is Golden Temple (Harmandir Sahib) located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0070,FAM_MON002_20,MON002,Golden Temple (Harmandir Sahib),Cultural,What cultural or religious significance does Golden Temple (Harmandir Sahib) hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0071,FAM_MON002_21,MON002,Golden Temple (Harmandir Sahib),Cultural,Is Golden Temple (Harmandir Sahib) recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0072,FAM_MON002_22,MON002,Golden Temple (Harmandir Sahib),Cultural,What festivals or national celebrations are observed at Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0073,FAM_MON002_23,MON002,Golden Temple (Harmandir Sahib),Cultural,What folklore or legendary stories are associated with Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0074,FAM_MON002_24,MON002,Golden Temple (Harmandir Sahib),Cultural,How does local community heritage preserve the living traditions of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0075,FAM_MON002_25,MON002,Golden Temple (Harmandir Sahib),Cultural,Is Golden Temple (Harmandir Sahib) dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0076,FAM_MON002_26,MON002,Golden Temple (Harmandir Sahib),Construction,How long did it take to complete the construction of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0077,FAM_MON002_27,MON002,Golden Temple (Harmandir Sahib),Construction,How many artisans or workers contributed to the building of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0078,FAM_MON002_28,MON002,Golden Temple (Harmandir Sahib),Construction,What engineering innovations were employed in Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0079,FAM_MON002_29,MON002,Golden Temple (Harmandir Sahib),Construction,What foundation techniques were used to support Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0080,FAM_MON002_30,MON002,Golden Temple (Harmandir Sahib),Construction,Has Golden Temple (Harmandir Sahib) undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0081,FAM_MON002_31,MON002,Golden Temple (Harmandir Sahib),Construction,Was Golden Temple (Harmandir Sahib) assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0082,FAM_MON002_32,MON002,Golden Temple (Harmandir Sahib),Material,What primary building materials were used in Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0083,FAM_MON002_33,MON002,Golden Temple (Harmandir Sahib),Material,"Was Golden Temple (Harmandir Sahib) constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0084,FAM_MON002_34,MON002,Golden Temple (Harmandir Sahib),Material,Where were the building stones for Golden Temple (Harmandir Sahib) quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0085,FAM_MON002_35,MON002,Golden Temple (Harmandir Sahib),Material,Does Golden Temple (Harmandir Sahib) feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0086,FAM_MON002_36,MON002,Golden Temple (Harmandir Sahib),Material,What mortars or binders held together the massive masonry of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0087,FAM_MON002_37,MON002,Golden Temple (Harmandir Sahib),Material,Is the dome of Golden Temple (Harmandir Sahib) coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0088,FAM_MON002_38,MON002,Golden Temple (Harmandir Sahib),Recommendation,What other heritage monuments should I visit near Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0089,FAM_MON002_39,MON002,Golden Temple (Harmandir Sahib),Recommendation,What is the best time of day and season to visit Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0090,FAM_MON002_40,MON002,Golden Temple (Harmandir Sahib),Recommendation,Can you recommend monuments with similar architecture to Golden Temple (Harmandir Sahib) in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0091,FAM_MON002_41,MON002,Golden Temple (Harmandir Sahib),Recommendation,Are there museum galleries or sound and light shows at Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0092,FAM_MON002_42,MON002,Golden Temple (Harmandir Sahib),Recommendation,What photography vantage point offers the best perspective of Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0093,FAM_MON002_43,MON002,Golden Temple (Harmandir Sahib),Recommendation,What local cuisine or traditional market is recommended near Golden Temple (Harmandir Sahib)?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0094,FAM_MON002_44,MON002,Golden Temple (Harmandir Sahib),Recommendation,Can I book a commercial submarine tour directly inside Golden Temple (Harmandir Sahib)?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0095,FAM_MON002_45,MON002,Golden Temple (Harmandir Sahib),Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0096,FAM_MON002_46,MON002,Golden Temple (Harmandir Sahib),Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0097,FAM_MON002_47,MON002,Golden Temple (Harmandir Sahib),Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0098,FAM_MON002_48,MON002,Golden Temple (Harmandir Sahib),Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0099,FAM_MON002_49,MON002,Golden Temple (Harmandir Sahib),Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0100,FAM_MON002_50,MON002,Golden Temple (Harmandir Sahib),Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0101,FAM_MON003_01,MON003,Gol Gumbaz,Historical,Who commissioned or built Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0102,FAM_MON003_02,MON003,Gol Gumbaz,Historical,In which century or time period was Gol Gumbaz erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0103,FAM_MON003_03,MON003,Gol Gumbaz,Historical,What dynasty or ruling empire is Gol Gumbaz associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0104,FAM_MON003_04,MON003,Gol Gumbaz,Historical,What major historical event or milestone led to the construction of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0105,FAM_MON003_05,MON003,Gol Gumbaz,Historical,Was Gol Gumbaz built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0106,FAM_MON003_06,MON003,Gol Gumbaz,Historical,Did the Portuguese or British construct Gol Gumbaz?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0107,FAM_MON003_07,MON003,Gol Gumbaz,Architectural,What architectural style does Gol Gumbaz represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0108,FAM_MON003_08,MON003,Gol Gumbaz,Architectural,What distinctive design elements or arches characterize Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0109,FAM_MON003_09,MON003,Gol Gumbaz,Architectural,How tall are the minarets or towers of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0110,FAM_MON003_10,MON003,Gol Gumbaz,Architectural,Does Gol Gumbaz incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0111,FAM_MON003_11,MON003,Gol Gumbaz,Architectural,Describe the symmetry and layout of Gol Gumbaz.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0112,FAM_MON003_12,MON003,Gol Gumbaz,Architectural,Is there a central dome or crowning canopy on Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0113,FAM_MON003_13,MON003,Gol Gumbaz,Architectural,Was Gol Gumbaz designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0114,FAM_MON003_14,MON003,Gol Gumbaz,Geographical,In which city and state of India is Gol Gumbaz located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0115,FAM_MON003_15,MON003,Gol Gumbaz,Geographical,What are the approximate geographic coordinates of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0116,FAM_MON003_16,MON003,Gol Gumbaz,Geographical,Which river or water body flows near Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0117,FAM_MON003_17,MON003,Gol Gumbaz,Geographical,Is Gol Gumbaz situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0118,FAM_MON003_18,MON003,Gol Gumbaz,Geographical,How far is Gol Gumbaz from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0119,FAM_MON003_19,MON003,Gol Gumbaz,Geographical,Is Gol Gumbaz located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0120,FAM_MON003_20,MON003,Gol Gumbaz,Cultural,What cultural or religious significance does Gol Gumbaz hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0121,FAM_MON003_21,MON003,Gol Gumbaz,Cultural,Is Gol Gumbaz recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0122,FAM_MON003_22,MON003,Gol Gumbaz,Cultural,What festivals or national celebrations are observed at Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0123,FAM_MON003_23,MON003,Gol Gumbaz,Cultural,What folklore or legendary stories are associated with Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0124,FAM_MON003_24,MON003,Gol Gumbaz,Cultural,How does local community heritage preserve the living traditions of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0125,FAM_MON003_25,MON003,Gol Gumbaz,Cultural,Is Gol Gumbaz dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0126,FAM_MON003_26,MON003,Gol Gumbaz,Construction,How long did it take to complete the construction of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0127,FAM_MON003_27,MON003,Gol Gumbaz,Construction,How many artisans or workers contributed to the building of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0128,FAM_MON003_28,MON003,Gol Gumbaz,Construction,What engineering innovations were employed in Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0129,FAM_MON003_29,MON003,Gol Gumbaz,Construction,What foundation techniques were used to support Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0130,FAM_MON003_30,MON003,Gol Gumbaz,Construction,Has Gol Gumbaz undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0131,FAM_MON003_31,MON003,Gol Gumbaz,Construction,Was Gol Gumbaz assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0132,FAM_MON003_32,MON003,Gol Gumbaz,Material,What primary building materials were used in Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0133,FAM_MON003_33,MON003,Gol Gumbaz,Material,"Was Gol Gumbaz constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0134,FAM_MON003_34,MON003,Gol Gumbaz,Material,Where were the building stones for Gol Gumbaz quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0135,FAM_MON003_35,MON003,Gol Gumbaz,Material,Does Gol Gumbaz feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0136,FAM_MON003_36,MON003,Gol Gumbaz,Material,What mortars or binders held together the massive masonry of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0137,FAM_MON003_37,MON003,Gol Gumbaz,Material,Is the dome of Gol Gumbaz coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0138,FAM_MON003_38,MON003,Gol Gumbaz,Recommendation,What other heritage monuments should I visit near Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0139,FAM_MON003_39,MON003,Gol Gumbaz,Recommendation,What is the best time of day and season to visit Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0140,FAM_MON003_40,MON003,Gol Gumbaz,Recommendation,Can you recommend monuments with similar architecture to Gol Gumbaz in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0141,FAM_MON003_41,MON003,Gol Gumbaz,Recommendation,Are there museum galleries or sound and light shows at Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0142,FAM_MON003_42,MON003,Gol Gumbaz,Recommendation,What photography vantage point offers the best perspective of Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0143,FAM_MON003_43,MON003,Gol Gumbaz,Recommendation,What local cuisine or traditional market is recommended near Gol Gumbaz?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0144,FAM_MON003_44,MON003,Gol Gumbaz,Recommendation,Can I book a commercial submarine tour directly inside Gol Gumbaz?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0145,FAM_MON003_45,MON003,Gol Gumbaz,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0146,FAM_MON003_46,MON003,Gol Gumbaz,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0147,FAM_MON003_47,MON003,Gol Gumbaz,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0148,FAM_MON003_48,MON003,Gol Gumbaz,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0149,FAM_MON003_49,MON003,Gol Gumbaz,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0150,FAM_MON003_50,MON003,Gol Gumbaz,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0151,FAM_MON004_01,MON004,Hawa Mahal,Historical,Who commissioned or built Hawa Mahal?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0152,FAM_MON004_02,MON004,Hawa Mahal,Historical,In which century or time period was Hawa Mahal erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0153,FAM_MON004_03,MON004,Hawa Mahal,Historical,What dynasty or ruling empire is Hawa Mahal associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0154,FAM_MON004_04,MON004,Hawa Mahal,Historical,What major historical event or milestone led to the construction of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0155,FAM_MON004_05,MON004,Hawa Mahal,Historical,Was Hawa Mahal built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0156,FAM_MON004_06,MON004,Hawa Mahal,Historical,Did the Portuguese or British construct Hawa Mahal?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0157,FAM_MON004_07,MON004,Hawa Mahal,Architectural,What architectural style does Hawa Mahal represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0158,FAM_MON004_08,MON004,Hawa Mahal,Architectural,What distinctive design elements or arches characterize Hawa Mahal?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0159,FAM_MON004_09,MON004,Hawa Mahal,Architectural,How tall are the minarets or towers of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0160,FAM_MON004_10,MON004,Hawa Mahal,Architectural,Does Hawa Mahal incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0161,FAM_MON004_11,MON004,Hawa Mahal,Architectural,Describe the symmetry and layout of Hawa Mahal.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0162,FAM_MON004_12,MON004,Hawa Mahal,Architectural,Is there a central dome or crowning canopy on Hawa Mahal?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0163,FAM_MON004_13,MON004,Hawa Mahal,Architectural,Was Hawa Mahal designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0164,FAM_MON004_14,MON004,Hawa Mahal,Geographical,In which city and state of India is Hawa Mahal located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0165,FAM_MON004_15,MON004,Hawa Mahal,Geographical,What are the approximate geographic coordinates of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0166,FAM_MON004_16,MON004,Hawa Mahal,Geographical,Which river or water body flows near Hawa Mahal?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0167,FAM_MON004_17,MON004,Hawa Mahal,Geographical,Is Hawa Mahal situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0168,FAM_MON004_18,MON004,Hawa Mahal,Geographical,How far is Hawa Mahal from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0169,FAM_MON004_19,MON004,Hawa Mahal,Geographical,Is Hawa Mahal located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0170,FAM_MON004_20,MON004,Hawa Mahal,Cultural,What cultural or religious significance does Hawa Mahal hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0171,FAM_MON004_21,MON004,Hawa Mahal,Cultural,Is Hawa Mahal recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0172,FAM_MON004_22,MON004,Hawa Mahal,Cultural,What festivals or national celebrations are observed at Hawa Mahal?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0173,FAM_MON004_23,MON004,Hawa Mahal,Cultural,What folklore or legendary stories are associated with Hawa Mahal?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0174,FAM_MON004_24,MON004,Hawa Mahal,Cultural,How does local community heritage preserve the living traditions of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0175,FAM_MON004_25,MON004,Hawa Mahal,Cultural,Is Hawa Mahal dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0176,FAM_MON004_26,MON004,Hawa Mahal,Construction,How long did it take to complete the construction of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0177,FAM_MON004_27,MON004,Hawa Mahal,Construction,How many artisans or workers contributed to the building of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0178,FAM_MON004_28,MON004,Hawa Mahal,Construction,What engineering innovations were employed in Hawa Mahal?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0179,FAM_MON004_29,MON004,Hawa Mahal,Construction,What foundation techniques were used to support Hawa Mahal?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0180,FAM_MON004_30,MON004,Hawa Mahal,Construction,Has Hawa Mahal undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0181,FAM_MON004_31,MON004,Hawa Mahal,Construction,Was Hawa Mahal assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0182,FAM_MON004_32,MON004,Hawa Mahal,Material,What primary building materials were used in Hawa Mahal?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0183,FAM_MON004_33,MON004,Hawa Mahal,Material,"Was Hawa Mahal constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0184,FAM_MON004_34,MON004,Hawa Mahal,Material,Where were the building stones for Hawa Mahal quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0185,FAM_MON004_35,MON004,Hawa Mahal,Material,Does Hawa Mahal feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0186,FAM_MON004_36,MON004,Hawa Mahal,Material,What mortars or binders held together the massive masonry of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0187,FAM_MON004_37,MON004,Hawa Mahal,Material,Is the dome of Hawa Mahal coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0188,FAM_MON004_38,MON004,Hawa Mahal,Recommendation,What other heritage monuments should I visit near Hawa Mahal?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0189,FAM_MON004_39,MON004,Hawa Mahal,Recommendation,What is the best time of day and season to visit Hawa Mahal?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0190,FAM_MON004_40,MON004,Hawa Mahal,Recommendation,Can you recommend monuments with similar architecture to Hawa Mahal in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0191,FAM_MON004_41,MON004,Hawa Mahal,Recommendation,Are there museum galleries or sound and light shows at Hawa Mahal?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0192,FAM_MON004_42,MON004,Hawa Mahal,Recommendation,What photography vantage point offers the best perspective of Hawa Mahal?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0193,FAM_MON004_43,MON004,Hawa Mahal,Recommendation,What local cuisine or traditional market is recommended near Hawa Mahal?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0194,FAM_MON004_44,MON004,Hawa Mahal,Recommendation,Can I book a commercial submarine tour directly inside Hawa Mahal?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0195,FAM_MON004_45,MON004,Hawa Mahal,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0196,FAM_MON004_46,MON004,Hawa Mahal,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0197,FAM_MON004_47,MON004,Hawa Mahal,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0198,FAM_MON004_48,MON004,Hawa Mahal,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0199,FAM_MON004_49,MON004,Hawa Mahal,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0200,FAM_MON004_50,MON004,Hawa Mahal,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0201,FAM_MON005_01,MON005,India Gate,Historical,Who commissioned or built India Gate?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0202,FAM_MON005_02,MON005,India Gate,Historical,In which century or time period was India Gate erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0203,FAM_MON005_03,MON005,India Gate,Historical,What dynasty or ruling empire is India Gate associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0204,FAM_MON005_04,MON005,India Gate,Historical,What major historical event or milestone led to the construction of India Gate?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0205,FAM_MON005_05,MON005,India Gate,Historical,Was India Gate built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0206,FAM_MON005_06,MON005,India Gate,Historical,Did the Portuguese or British construct India Gate?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0207,FAM_MON005_07,MON005,India Gate,Architectural,What architectural style does India Gate represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0208,FAM_MON005_08,MON005,India Gate,Architectural,What distinctive design elements or arches characterize India Gate?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0209,FAM_MON005_09,MON005,India Gate,Architectural,How tall are the minarets or towers of India Gate?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0210,FAM_MON005_10,MON005,India Gate,Architectural,Does India Gate incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0211,FAM_MON005_11,MON005,India Gate,Architectural,Describe the symmetry and layout of India Gate.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0212,FAM_MON005_12,MON005,India Gate,Architectural,Is there a central dome or crowning canopy on India Gate?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0213,FAM_MON005_13,MON005,India Gate,Architectural,Was India Gate designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0214,FAM_MON005_14,MON005,India Gate,Geographical,In which city and state of India is India Gate located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0215,FAM_MON005_15,MON005,India Gate,Geographical,What are the approximate geographic coordinates of India Gate?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0216,FAM_MON005_16,MON005,India Gate,Geographical,Which river or water body flows near India Gate?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0217,FAM_MON005_17,MON005,India Gate,Geographical,Is India Gate situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0218,FAM_MON005_18,MON005,India Gate,Geographical,How far is India Gate from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0219,FAM_MON005_19,MON005,India Gate,Geographical,Is India Gate located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0220,FAM_MON005_20,MON005,India Gate,Cultural,What cultural or religious significance does India Gate hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0221,FAM_MON005_21,MON005,India Gate,Cultural,Is India Gate recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0222,FAM_MON005_22,MON005,India Gate,Cultural,What festivals or national celebrations are observed at India Gate?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0223,FAM_MON005_23,MON005,India Gate,Cultural,What folklore or legendary stories are associated with India Gate?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0224,FAM_MON005_24,MON005,India Gate,Cultural,How does local community heritage preserve the living traditions of India Gate?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0225,FAM_MON005_25,MON005,India Gate,Cultural,Is India Gate dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0226,FAM_MON005_26,MON005,India Gate,Construction,How long did it take to complete the construction of India Gate?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0227,FAM_MON005_27,MON005,India Gate,Construction,How many artisans or workers contributed to the building of India Gate?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0228,FAM_MON005_28,MON005,India Gate,Construction,What engineering innovations were employed in India Gate?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0229,FAM_MON005_29,MON005,India Gate,Construction,What foundation techniques were used to support India Gate?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0230,FAM_MON005_30,MON005,India Gate,Construction,Has India Gate undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0231,FAM_MON005_31,MON005,India Gate,Construction,Was India Gate assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0232,FAM_MON005_32,MON005,India Gate,Material,What primary building materials were used in India Gate?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0233,FAM_MON005_33,MON005,India Gate,Material,"Was India Gate constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0234,FAM_MON005_34,MON005,India Gate,Material,Where were the building stones for India Gate quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0235,FAM_MON005_35,MON005,India Gate,Material,Does India Gate feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0236,FAM_MON005_36,MON005,India Gate,Material,What mortars or binders held together the massive masonry of India Gate?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0237,FAM_MON005_37,MON005,India Gate,Material,Is the dome of India Gate coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0238,FAM_MON005_38,MON005,India Gate,Recommendation,What other heritage monuments should I visit near India Gate?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0239,FAM_MON005_39,MON005,India Gate,Recommendation,What is the best time of day and season to visit India Gate?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0240,FAM_MON005_40,MON005,India Gate,Recommendation,Can you recommend monuments with similar architecture to India Gate in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0241,FAM_MON005_41,MON005,India Gate,Recommendation,Are there museum galleries or sound and light shows at India Gate?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0242,FAM_MON005_42,MON005,India Gate,Recommendation,What photography vantage point offers the best perspective of India Gate?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0243,FAM_MON005_43,MON005,India Gate,Recommendation,What local cuisine or traditional market is recommended near India Gate?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0244,FAM_MON005_44,MON005,India Gate,Recommendation,Can I book a commercial submarine tour directly inside India Gate?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0245,FAM_MON005_45,MON005,India Gate,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0246,FAM_MON005_46,MON005,India Gate,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0247,FAM_MON005_47,MON005,India Gate,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0248,FAM_MON005_48,MON005,India Gate,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0249,FAM_MON005_49,MON005,India Gate,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0250,FAM_MON005_50,MON005,India Gate,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0251,FAM_MON006_01,MON006,Mysore Palace,Historical,Who commissioned or built Mysore Palace?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0252,FAM_MON006_02,MON006,Mysore Palace,Historical,In which century or time period was Mysore Palace erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0253,FAM_MON006_03,MON006,Mysore Palace,Historical,What dynasty or ruling empire is Mysore Palace associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0254,FAM_MON006_04,MON006,Mysore Palace,Historical,What major historical event or milestone led to the construction of Mysore Palace?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0255,FAM_MON006_05,MON006,Mysore Palace,Historical,Was Mysore Palace built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0256,FAM_MON006_06,MON006,Mysore Palace,Historical,Did the Portuguese or British construct Mysore Palace?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0257,FAM_MON006_07,MON006,Mysore Palace,Architectural,What architectural style does Mysore Palace represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0258,FAM_MON006_08,MON006,Mysore Palace,Architectural,What distinctive design elements or arches characterize Mysore Palace?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0259,FAM_MON006_09,MON006,Mysore Palace,Architectural,How tall are the minarets or towers of Mysore Palace?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0260,FAM_MON006_10,MON006,Mysore Palace,Architectural,Does Mysore Palace incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0261,FAM_MON006_11,MON006,Mysore Palace,Architectural,Describe the symmetry and layout of Mysore Palace.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0262,FAM_MON006_12,MON006,Mysore Palace,Architectural,Is there a central dome or crowning canopy on Mysore Palace?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0263,FAM_MON006_13,MON006,Mysore Palace,Architectural,Was Mysore Palace designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0264,FAM_MON006_14,MON006,Mysore Palace,Geographical,In which city and state of India is Mysore Palace located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0265,FAM_MON006_15,MON006,Mysore Palace,Geographical,What are the approximate geographic coordinates of Mysore Palace?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0266,FAM_MON006_16,MON006,Mysore Palace,Geographical,Which river or water body flows near Mysore Palace?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0267,FAM_MON006_17,MON006,Mysore Palace,Geographical,Is Mysore Palace situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0268,FAM_MON006_18,MON006,Mysore Palace,Geographical,How far is Mysore Palace from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0269,FAM_MON006_19,MON006,Mysore Palace,Geographical,Is Mysore Palace located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0270,FAM_MON006_20,MON006,Mysore Palace,Cultural,What cultural or religious significance does Mysore Palace hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0271,FAM_MON006_21,MON006,Mysore Palace,Cultural,Is Mysore Palace recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0272,FAM_MON006_22,MON006,Mysore Palace,Cultural,What festivals or national celebrations are observed at Mysore Palace?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0273,FAM_MON006_23,MON006,Mysore Palace,Cultural,What folklore or legendary stories are associated with Mysore Palace?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0274,FAM_MON006_24,MON006,Mysore Palace,Cultural,How does local community heritage preserve the living traditions of Mysore Palace?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0275,FAM_MON006_25,MON006,Mysore Palace,Cultural,Is Mysore Palace dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0276,FAM_MON006_26,MON006,Mysore Palace,Construction,How long did it take to complete the construction of Mysore Palace?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0277,FAM_MON006_27,MON006,Mysore Palace,Construction,How many artisans or workers contributed to the building of Mysore Palace?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0278,FAM_MON006_28,MON006,Mysore Palace,Construction,What engineering innovations were employed in Mysore Palace?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0279,FAM_MON006_29,MON006,Mysore Palace,Construction,What foundation techniques were used to support Mysore Palace?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0280,FAM_MON006_30,MON006,Mysore Palace,Construction,Has Mysore Palace undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0281,FAM_MON006_31,MON006,Mysore Palace,Construction,Was Mysore Palace assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0282,FAM_MON006_32,MON006,Mysore Palace,Material,What primary building materials were used in Mysore Palace?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0283,FAM_MON006_33,MON006,Mysore Palace,Material,"Was Mysore Palace constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0284,FAM_MON006_34,MON006,Mysore Palace,Material,Where were the building stones for Mysore Palace quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0285,FAM_MON006_35,MON006,Mysore Palace,Material,Does Mysore Palace feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0286,FAM_MON006_36,MON006,Mysore Palace,Material,What mortars or binders held together the massive masonry of Mysore Palace?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0287,FAM_MON006_37,MON006,Mysore Palace,Material,Is the dome of Mysore Palace coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0288,FAM_MON006_38,MON006,Mysore Palace,Recommendation,What other heritage monuments should I visit near Mysore Palace?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0289,FAM_MON006_39,MON006,Mysore Palace,Recommendation,What is the best time of day and season to visit Mysore Palace?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0290,FAM_MON006_40,MON006,Mysore Palace,Recommendation,Can you recommend monuments with similar architecture to Mysore Palace in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0291,FAM_MON006_41,MON006,Mysore Palace,Recommendation,Are there museum galleries or sound and light shows at Mysore Palace?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0292,FAM_MON006_42,MON006,Mysore Palace,Recommendation,What photography vantage point offers the best perspective of Mysore Palace?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0293,FAM_MON006_43,MON006,Mysore Palace,Recommendation,What local cuisine or traditional market is recommended near Mysore Palace?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0294,FAM_MON006_44,MON006,Mysore Palace,Recommendation,Can I book a commercial submarine tour directly inside Mysore Palace?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0295,FAM_MON006_45,MON006,Mysore Palace,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0296,FAM_MON006_46,MON006,Mysore Palace,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0297,FAM_MON006_47,MON006,Mysore Palace,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0298,FAM_MON006_48,MON006,Mysore Palace,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0299,FAM_MON006_49,MON006,Mysore Palace,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0300,FAM_MON006_50,MON006,Mysore Palace,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0301,FAM_MON007_01,MON007,Qutub Minar,Historical,Who commissioned or built Qutub Minar?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0302,FAM_MON007_02,MON007,Qutub Minar,Historical,In which century or time period was Qutub Minar erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0303,FAM_MON007_03,MON007,Qutub Minar,Historical,What dynasty or ruling empire is Qutub Minar associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0304,FAM_MON007_04,MON007,Qutub Minar,Historical,What major historical event or milestone led to the construction of Qutub Minar?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0305,FAM_MON007_05,MON007,Qutub Minar,Historical,Was Qutub Minar built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0306,FAM_MON007_06,MON007,Qutub Minar,Historical,Did the Portuguese or British construct Qutub Minar?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0307,FAM_MON007_07,MON007,Qutub Minar,Architectural,What architectural style does Qutub Minar represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0308,FAM_MON007_08,MON007,Qutub Minar,Architectural,What distinctive design elements or arches characterize Qutub Minar?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0309,FAM_MON007_09,MON007,Qutub Minar,Architectural,How tall are the minarets or towers of Qutub Minar?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0310,FAM_MON007_10,MON007,Qutub Minar,Architectural,Does Qutub Minar incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0311,FAM_MON007_11,MON007,Qutub Minar,Architectural,Describe the symmetry and layout of Qutub Minar.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0312,FAM_MON007_12,MON007,Qutub Minar,Architectural,Is there a central dome or crowning canopy on Qutub Minar?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0313,FAM_MON007_13,MON007,Qutub Minar,Architectural,Was Qutub Minar designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0314,FAM_MON007_14,MON007,Qutub Minar,Geographical,In which city and state of India is Qutub Minar located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0315,FAM_MON007_15,MON007,Qutub Minar,Geographical,What are the approximate geographic coordinates of Qutub Minar?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0316,FAM_MON007_16,MON007,Qutub Minar,Geographical,Which river or water body flows near Qutub Minar?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0317,FAM_MON007_17,MON007,Qutub Minar,Geographical,Is Qutub Minar situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0318,FAM_MON007_18,MON007,Qutub Minar,Geographical,How far is Qutub Minar from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0319,FAM_MON007_19,MON007,Qutub Minar,Geographical,Is Qutub Minar located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0320,FAM_MON007_20,MON007,Qutub Minar,Cultural,What cultural or religious significance does Qutub Minar hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0321,FAM_MON007_21,MON007,Qutub Minar,Cultural,Is Qutub Minar recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0322,FAM_MON007_22,MON007,Qutub Minar,Cultural,What festivals or national celebrations are observed at Qutub Minar?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0323,FAM_MON007_23,MON007,Qutub Minar,Cultural,What folklore or legendary stories are associated with Qutub Minar?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0324,FAM_MON007_24,MON007,Qutub Minar,Cultural,How does local community heritage preserve the living traditions of Qutub Minar?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0325,FAM_MON007_25,MON007,Qutub Minar,Cultural,Is Qutub Minar dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0326,FAM_MON007_26,MON007,Qutub Minar,Construction,How long did it take to complete the construction of Qutub Minar?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0327,FAM_MON007_27,MON007,Qutub Minar,Construction,How many artisans or workers contributed to the building of Qutub Minar?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0328,FAM_MON007_28,MON007,Qutub Minar,Construction,What engineering innovations were employed in Qutub Minar?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0329,FAM_MON007_29,MON007,Qutub Minar,Construction,What foundation techniques were used to support Qutub Minar?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0330,FAM_MON007_30,MON007,Qutub Minar,Construction,Has Qutub Minar undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0331,FAM_MON007_31,MON007,Qutub Minar,Construction,Was Qutub Minar assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0332,FAM_MON007_32,MON007,Qutub Minar,Material,What primary building materials were used in Qutub Minar?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0333,FAM_MON007_33,MON007,Qutub Minar,Material,"Was Qutub Minar constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0334,FAM_MON007_34,MON007,Qutub Minar,Material,Where were the building stones for Qutub Minar quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0335,FAM_MON007_35,MON007,Qutub Minar,Material,Does Qutub Minar feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0336,FAM_MON007_36,MON007,Qutub Minar,Material,What mortars or binders held together the massive masonry of Qutub Minar?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0337,FAM_MON007_37,MON007,Qutub Minar,Material,Is the dome of Qutub Minar coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0338,FAM_MON007_38,MON007,Qutub Minar,Recommendation,What other heritage monuments should I visit near Qutub Minar?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0339,FAM_MON007_39,MON007,Qutub Minar,Recommendation,What is the best time of day and season to visit Qutub Minar?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0340,FAM_MON007_40,MON007,Qutub Minar,Recommendation,Can you recommend monuments with similar architecture to Qutub Minar in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0341,FAM_MON007_41,MON007,Qutub Minar,Recommendation,Are there museum galleries or sound and light shows at Qutub Minar?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0342,FAM_MON007_42,MON007,Qutub Minar,Recommendation,What photography vantage point offers the best perspective of Qutub Minar?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0343,FAM_MON007_43,MON007,Qutub Minar,Recommendation,What local cuisine or traditional market is recommended near Qutub Minar?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0344,FAM_MON007_44,MON007,Qutub Minar,Recommendation,Can I book a commercial submarine tour directly inside Qutub Minar?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0345,FAM_MON007_45,MON007,Qutub Minar,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0346,FAM_MON007_46,MON007,Qutub Minar,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0347,FAM_MON007_47,MON007,Qutub Minar,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0348,FAM_MON007_48,MON007,Qutub Minar,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0349,FAM_MON007_49,MON007,Qutub Minar,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0350,FAM_MON007_50,MON007,Qutub Minar,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0351,FAM_MON008_01,MON008,Red Fort,Historical,Who commissioned or built Red Fort?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0352,FAM_MON008_02,MON008,Red Fort,Historical,In which century or time period was Red Fort erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0353,FAM_MON008_03,MON008,Red Fort,Historical,What dynasty or ruling empire is Red Fort associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0354,FAM_MON008_04,MON008,Red Fort,Historical,What major historical event or milestone led to the construction of Red Fort?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0355,FAM_MON008_05,MON008,Red Fort,Historical,Was Red Fort built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0356,FAM_MON008_06,MON008,Red Fort,Historical,Did the Portuguese or British construct Red Fort?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0357,FAM_MON008_07,MON008,Red Fort,Architectural,What architectural style does Red Fort represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0358,FAM_MON008_08,MON008,Red Fort,Architectural,What distinctive design elements or arches characterize Red Fort?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0359,FAM_MON008_09,MON008,Red Fort,Architectural,How tall are the minarets or towers of Red Fort?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0360,FAM_MON008_10,MON008,Red Fort,Architectural,Does Red Fort incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0361,FAM_MON008_11,MON008,Red Fort,Architectural,Describe the symmetry and layout of Red Fort.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0362,FAM_MON008_12,MON008,Red Fort,Architectural,Is there a central dome or crowning canopy on Red Fort?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0363,FAM_MON008_13,MON008,Red Fort,Architectural,Was Red Fort designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0364,FAM_MON008_14,MON008,Red Fort,Geographical,In which city and state of India is Red Fort located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0365,FAM_MON008_15,MON008,Red Fort,Geographical,What are the approximate geographic coordinates of Red Fort?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0366,FAM_MON008_16,MON008,Red Fort,Geographical,Which river or water body flows near Red Fort?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0367,FAM_MON008_17,MON008,Red Fort,Geographical,Is Red Fort situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0368,FAM_MON008_18,MON008,Red Fort,Geographical,How far is Red Fort from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0369,FAM_MON008_19,MON008,Red Fort,Geographical,Is Red Fort located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0370,FAM_MON008_20,MON008,Red Fort,Cultural,What cultural or religious significance does Red Fort hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0371,FAM_MON008_21,MON008,Red Fort,Cultural,Is Red Fort recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0372,FAM_MON008_22,MON008,Red Fort,Cultural,What festivals or national celebrations are observed at Red Fort?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0373,FAM_MON008_23,MON008,Red Fort,Cultural,What folklore or legendary stories are associated with Red Fort?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0374,FAM_MON008_24,MON008,Red Fort,Cultural,How does local community heritage preserve the living traditions of Red Fort?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0375,FAM_MON008_25,MON008,Red Fort,Cultural,Is Red Fort dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0376,FAM_MON008_26,MON008,Red Fort,Construction,How long did it take to complete the construction of Red Fort?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0377,FAM_MON008_27,MON008,Red Fort,Construction,How many artisans or workers contributed to the building of Red Fort?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0378,FAM_MON008_28,MON008,Red Fort,Construction,What engineering innovations were employed in Red Fort?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0379,FAM_MON008_29,MON008,Red Fort,Construction,What foundation techniques were used to support Red Fort?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0380,FAM_MON008_30,MON008,Red Fort,Construction,Has Red Fort undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0381,FAM_MON008_31,MON008,Red Fort,Construction,Was Red Fort assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0382,FAM_MON008_32,MON008,Red Fort,Material,What primary building materials were used in Red Fort?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0383,FAM_MON008_33,MON008,Red Fort,Material,"Was Red Fort constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0384,FAM_MON008_34,MON008,Red Fort,Material,Where were the building stones for Red Fort quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0385,FAM_MON008_35,MON008,Red Fort,Material,Does Red Fort feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0386,FAM_MON008_36,MON008,Red Fort,Material,What mortars or binders held together the massive masonry of Red Fort?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0387,FAM_MON008_37,MON008,Red Fort,Material,Is the dome of Red Fort coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0388,FAM_MON008_38,MON008,Red Fort,Recommendation,What other heritage monuments should I visit near Red Fort?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0389,FAM_MON008_39,MON008,Red Fort,Recommendation,What is the best time of day and season to visit Red Fort?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0390,FAM_MON008_40,MON008,Red Fort,Recommendation,Can you recommend monuments with similar architecture to Red Fort in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0391,FAM_MON008_41,MON008,Red Fort,Recommendation,Are there museum galleries or sound and light shows at Red Fort?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0392,FAM_MON008_42,MON008,Red Fort,Recommendation,What photography vantage point offers the best perspective of Red Fort?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0393,FAM_MON008_43,MON008,Red Fort,Recommendation,What local cuisine or traditional market is recommended near Red Fort?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0394,FAM_MON008_44,MON008,Red Fort,Recommendation,Can I book a commercial submarine tour directly inside Red Fort?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0395,FAM_MON008_45,MON008,Red Fort,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0396,FAM_MON008_46,MON008,Red Fort,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0397,FAM_MON008_47,MON008,Red Fort,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0398,FAM_MON008_48,MON008,Red Fort,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0399,FAM_MON008_49,MON008,Red Fort,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0400,FAM_MON008_50,MON008,Red Fort,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0401,FAM_MON009_01,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,Who commissioned or built Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0402,FAM_MON009_02,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,In which century or time period was Stone Chariot at Vijaya Vittala Temple erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0403,FAM_MON009_03,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,What dynasty or ruling empire is Stone Chariot at Vijaya Vittala Temple associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0404,FAM_MON009_04,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,What major historical event or milestone led to the construction of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0405,FAM_MON009_05,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,Was Stone Chariot at Vijaya Vittala Temple built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0406,FAM_MON009_06,MON009,Stone Chariot at Vijaya Vittala Temple,Historical,Did the Portuguese or British construct Stone Chariot at Vijaya Vittala Temple?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0407,FAM_MON009_07,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,What architectural style does Stone Chariot at Vijaya Vittala Temple represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0408,FAM_MON009_08,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,What distinctive design elements or arches characterize Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0409,FAM_MON009_09,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,How tall are the minarets or towers of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0410,FAM_MON009_10,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,Does Stone Chariot at Vijaya Vittala Temple incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0411,FAM_MON009_11,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,Describe the symmetry and layout of Stone Chariot at Vijaya Vittala Temple.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0412,FAM_MON009_12,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,Is there a central dome or crowning canopy on Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0413,FAM_MON009_13,MON009,Stone Chariot at Vijaya Vittala Temple,Architectural,Was Stone Chariot at Vijaya Vittala Temple designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0414,FAM_MON009_14,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,In which city and state of India is Stone Chariot at Vijaya Vittala Temple located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0415,FAM_MON009_15,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,What are the approximate geographic coordinates of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0416,FAM_MON009_16,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,Which river or water body flows near Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0417,FAM_MON009_17,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,Is Stone Chariot at Vijaya Vittala Temple situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0418,FAM_MON009_18,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,How far is Stone Chariot at Vijaya Vittala Temple from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0419,FAM_MON009_19,MON009,Stone Chariot at Vijaya Vittala Temple,Geographical,Is Stone Chariot at Vijaya Vittala Temple located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0420,FAM_MON009_20,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,What cultural or religious significance does Stone Chariot at Vijaya Vittala Temple hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0421,FAM_MON009_21,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,Is Stone Chariot at Vijaya Vittala Temple recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0422,FAM_MON009_22,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,What festivals or national celebrations are observed at Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0423,FAM_MON009_23,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,What folklore or legendary stories are associated with Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0424,FAM_MON009_24,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,How does local community heritage preserve the living traditions of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0425,FAM_MON009_25,MON009,Stone Chariot at Vijaya Vittala Temple,Cultural,Is Stone Chariot at Vijaya Vittala Temple dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0426,FAM_MON009_26,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,How long did it take to complete the construction of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0427,FAM_MON009_27,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,How many artisans or workers contributed to the building of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0428,FAM_MON009_28,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,What engineering innovations were employed in Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0429,FAM_MON009_29,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,What foundation techniques were used to support Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0430,FAM_MON009_30,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,Has Stone Chariot at Vijaya Vittala Temple undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0431,FAM_MON009_31,MON009,Stone Chariot at Vijaya Vittala Temple,Construction,Was Stone Chariot at Vijaya Vittala Temple assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0432,FAM_MON009_32,MON009,Stone Chariot at Vijaya Vittala Temple,Material,What primary building materials were used in Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0433,FAM_MON009_33,MON009,Stone Chariot at Vijaya Vittala Temple,Material,"Was Stone Chariot at Vijaya Vittala Temple constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0434,FAM_MON009_34,MON009,Stone Chariot at Vijaya Vittala Temple,Material,Where were the building stones for Stone Chariot at Vijaya Vittala Temple quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0435,FAM_MON009_35,MON009,Stone Chariot at Vijaya Vittala Temple,Material,Does Stone Chariot at Vijaya Vittala Temple feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0436,FAM_MON009_36,MON009,Stone Chariot at Vijaya Vittala Temple,Material,What mortars or binders held together the massive masonry of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0437,FAM_MON009_37,MON009,Stone Chariot at Vijaya Vittala Temple,Material,Is the dome of Stone Chariot at Vijaya Vittala Temple coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0438,FAM_MON009_38,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,What other heritage monuments should I visit near Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0439,FAM_MON009_39,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,What is the best time of day and season to visit Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0440,FAM_MON009_40,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,Can you recommend monuments with similar architecture to Stone Chariot at Vijaya Vittala Temple in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0441,FAM_MON009_41,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,Are there museum galleries or sound and light shows at Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0442,FAM_MON009_42,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,What photography vantage point offers the best perspective of Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0443,FAM_MON009_43,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,What local cuisine or traditional market is recommended near Stone Chariot at Vijaya Vittala Temple?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0444,FAM_MON009_44,MON009,Stone Chariot at Vijaya Vittala Temple,Recommendation,Can I book a commercial submarine tour directly inside Stone Chariot at Vijaya Vittala Temple?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0445,FAM_MON009_45,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0446,FAM_MON009_46,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0447,FAM_MON009_47,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0448,FAM_MON009_48,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0449,FAM_MON009_49,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0450,FAM_MON009_50,MON009,Stone Chariot at Vijaya Vittala Temple,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test
+Q_MSC_0451,FAM_MON010_01,MON010,Taj Mahal,Historical,Who commissioned or built Taj Mahal?,True,False,True,False,Grounded via historical corpus,1,train
+Q_MSC_0452,FAM_MON010_02,MON010,Taj Mahal,Historical,In which century or time period was Taj Mahal erected?,True,False,True,False,Grounded via historical corpus,2,train
+Q_MSC_0453,FAM_MON010_03,MON010,Taj Mahal,Historical,What dynasty or ruling empire is Taj Mahal associated with?,True,False,True,False,Grounded via historical corpus,3,train
+Q_MSC_0454,FAM_MON010_04,MON010,Taj Mahal,Historical,What major historical event or milestone led to the construction of Taj Mahal?,True,False,True,False,Grounded via historical corpus,4,train
+Q_MSC_0455,FAM_MON010_05,MON010,Taj Mahal,Historical,Was Taj Mahal built during the medieval or modern colonial era?,True,False,True,False,Grounded via historical corpus,5,val
+Q_MSC_0456,FAM_MON010_06,MON010,Taj Mahal,Historical,Did the Portuguese or British construct Taj Mahal?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,6,test
+Q_MSC_0457,FAM_MON010_07,MON010,Taj Mahal,Architectural,What architectural style does Taj Mahal represent?,True,False,True,False,Grounded via historical corpus,7,train
+Q_MSC_0458,FAM_MON010_08,MON010,Taj Mahal,Architectural,What distinctive design elements or arches characterize Taj Mahal?,True,False,True,False,Grounded via historical corpus,8,train
+Q_MSC_0459,FAM_MON010_09,MON010,Taj Mahal,Architectural,How tall are the minarets or towers of Taj Mahal?,True,False,True,False,Grounded via historical corpus,9,train
+Q_MSC_0460,FAM_MON010_10,MON010,Taj Mahal,Architectural,Does Taj Mahal incorporate Indo-Islamic or Dravidian features?,True,False,True,False,Grounded via historical corpus,10,train
+Q_MSC_0461,FAM_MON010_11,MON010,Taj Mahal,Architectural,Describe the symmetry and layout of Taj Mahal.,True,False,True,False,Grounded via historical corpus,11,train
+Q_MSC_0462,FAM_MON010_12,MON010,Taj Mahal,Architectural,Is there a central dome or crowning canopy on Taj Mahal?,True,False,True,False,Grounded via historical corpus,12,val
+Q_MSC_0463,FAM_MON010_13,MON010,Taj Mahal,Architectural,Was Taj Mahal designed by European Baroque architects?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,13,val
+Q_MSC_0464,FAM_MON010_14,MON010,Taj Mahal,Geographical,In which city and state of India is Taj Mahal located?,True,False,True,False,Grounded via historical corpus,14,train
+Q_MSC_0465,FAM_MON010_15,MON010,Taj Mahal,Geographical,What are the approximate geographic coordinates of Taj Mahal?,True,False,True,False,Grounded via historical corpus,15,train
+Q_MSC_0466,FAM_MON010_16,MON010,Taj Mahal,Geographical,Which river or water body flows near Taj Mahal?,True,False,True,False,Grounded via historical corpus,16,train
+Q_MSC_0467,FAM_MON010_17,MON010,Taj Mahal,Geographical,Is Taj Mahal situated in North India or South India?,True,False,True,False,Grounded via historical corpus,17,train
+Q_MSC_0468,FAM_MON010_18,MON010,Taj Mahal,Geographical,How far is Taj Mahal from the nearest major international airport?,True,False,True,False,Grounded via historical corpus,18,val
+Q_MSC_0469,FAM_MON010_19,MON010,Taj Mahal,Geographical,Is Taj Mahal located along the Himalayan border with China?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,19,test
+Q_MSC_0470,FAM_MON010_20,MON010,Taj Mahal,Cultural,What cultural or religious significance does Taj Mahal hold?,True,False,True,False,Grounded via historical corpus,20,train
+Q_MSC_0471,FAM_MON010_21,MON010,Taj Mahal,Cultural,Is Taj Mahal recognized as an official UNESCO World Heritage Site?,True,False,True,False,Grounded via historical corpus,21,train
+Q_MSC_0472,FAM_MON010_22,MON010,Taj Mahal,Cultural,What festivals or national celebrations are observed at Taj Mahal?,True,False,True,False,Grounded via historical corpus,22,train
+Q_MSC_0473,FAM_MON010_23,MON010,Taj Mahal,Cultural,What folklore or legendary stories are associated with Taj Mahal?,True,False,True,False,Grounded via historical corpus,23,train
+Q_MSC_0474,FAM_MON010_24,MON010,Taj Mahal,Cultural,How does local community heritage preserve the living traditions of Taj Mahal?,True,False,True,False,Grounded via historical corpus,24,val
+Q_MSC_0475,FAM_MON010_25,MON010,Taj Mahal,Cultural,Is Taj Mahal dedicated to Greek mythological deities?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,25,train
+Q_MSC_0476,FAM_MON010_26,MON010,Taj Mahal,Construction,How long did it take to complete the construction of Taj Mahal?,True,False,True,False,Grounded via historical corpus,26,train
+Q_MSC_0477,FAM_MON010_27,MON010,Taj Mahal,Construction,How many artisans or workers contributed to the building of Taj Mahal?,True,False,True,False,Grounded via historical corpus,27,train
+Q_MSC_0478,FAM_MON010_28,MON010,Taj Mahal,Construction,What engineering innovations were employed in Taj Mahal?,True,False,True,False,Grounded via historical corpus,28,train
+Q_MSC_0479,FAM_MON010_29,MON010,Taj Mahal,Construction,What foundation techniques were used to support Taj Mahal?,True,False,True,False,Grounded via historical corpus,29,train
+Q_MSC_0480,FAM_MON010_30,MON010,Taj Mahal,Construction,Has Taj Mahal undergone major conservation by the Archaeological Survey of India?,True,False,True,False,Grounded via historical corpus,30,test
+Q_MSC_0481,FAM_MON010_31,MON010,Taj Mahal,Construction,Was Taj Mahal assembled using prefabricated steel girders?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,31,val
+Q_MSC_0482,FAM_MON010_32,MON010,Taj Mahal,Material,What primary building materials were used in Taj Mahal?,True,False,True,False,Grounded via historical corpus,32,train
+Q_MSC_0483,FAM_MON010_33,MON010,Taj Mahal,Material,"Was Taj Mahal constructed using white marble, red sandstone, or granite?",True,False,True,False,Grounded via historical corpus,33,train
+Q_MSC_0484,FAM_MON010_34,MON010,Taj Mahal,Material,Where were the building stones for Taj Mahal quarried from?,True,False,True,False,Grounded via historical corpus,34,train
+Q_MSC_0485,FAM_MON010_35,MON010,Taj Mahal,Material,Does Taj Mahal feature intricate inlay work or pietra dura?,True,False,True,False,Grounded via historical corpus,35,train
+Q_MSC_0486,FAM_MON010_36,MON010,Taj Mahal,Material,What mortars or binders held together the massive masonry of Taj Mahal?,True,False,True,False,Grounded via historical corpus,36,test
+Q_MSC_0487,FAM_MON010_37,MON010,Taj Mahal,Material,Is the dome of Taj Mahal coated with synthetic titanium alloy?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,37,train
+Q_MSC_0488,FAM_MON010_38,MON010,Taj Mahal,Recommendation,What other heritage monuments should I visit near Taj Mahal?,True,False,True,False,Grounded via historical corpus,38,train
+Q_MSC_0489,FAM_MON010_39,MON010,Taj Mahal,Recommendation,What is the best time of day and season to visit Taj Mahal?,True,False,True,False,Grounded via historical corpus,39,train
+Q_MSC_0490,FAM_MON010_40,MON010,Taj Mahal,Recommendation,Can you recommend monuments with similar architecture to Taj Mahal in India?,True,False,True,False,Grounded via historical corpus,40,train
+Q_MSC_0491,FAM_MON010_41,MON010,Taj Mahal,Recommendation,Are there museum galleries or sound and light shows at Taj Mahal?,True,False,True,False,Grounded via historical corpus,41,train
+Q_MSC_0492,FAM_MON010_42,MON010,Taj Mahal,Recommendation,What photography vantage point offers the best perspective of Taj Mahal?,True,False,True,False,Grounded via historical corpus,42,train
+Q_MSC_0493,FAM_MON010_43,MON010,Taj Mahal,Recommendation,What local cuisine or traditional market is recommended near Taj Mahal?,True,False,True,False,Grounded via historical corpus,43,val
+Q_MSC_0494,FAM_MON010_44,MON010,Taj Mahal,Recommendation,Can I book a commercial submarine tour directly inside Taj Mahal?,True,False,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,44,test
+Q_MSC_0495,FAM_MON010_45,MON010,Taj Mahal,Contextual,"Based on the image shown, which famous Indian monument am I viewing?",False,True,True,False,Grounded via historical corpus,45,train
+Q_MSC_0496,FAM_MON010_46,MON010,Taj Mahal,Contextual,What prominent structural elements are highlighted in this photograph?,False,True,True,False,Grounded via historical corpus,46,train
+Q_MSC_0497,FAM_MON010_47,MON010,Taj Mahal,Contextual,What visual cues in this frame identify this specific heritage structure?,False,True,True,False,Grounded via historical corpus,47,train
+Q_MSC_0498,FAM_MON010_48,MON010,Taj Mahal,Contextual,"From the visual appearance of this monument, tell me its dynasty and city location.",False,True,True,False,Grounded via historical corpus,48,val
+Q_MSC_0499,FAM_MON010_49,MON010,Taj Mahal,Contextual,"Judging from the architectural craft in this image, is this the authentic historic monument?",False,True,True,False,Grounded via historical corpus,49,test
+Q_MSC_0500,FAM_MON010_50,MON010,Taj Mahal,Contextual,Can this historic masonry monument be relocated intact to Europe?,False,True,False,True,Abstain gracefully: out-of-corpus or unhistorical claim.,50,test

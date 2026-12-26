@@ -1,0 +1,83 @@
+{
+  "dataset_name": "MonumentLens Speech Corpus (MSC-1.0)",
+  "version": "1.0.0",
+  "domain": "Multimodal Indian Heritage Tourism Question Answering",
+  "target_model": "OpenAI Whisper (whisper-base) fine-tuning",
+  "total_questions_defined": 500,
+  "questions_per_monument": 50,
+  "monuments_covered": 10,
+  "question_categories": {
+    "Architectural": 70,
+    "Recommendation": 70,
+    "Geographical": 60,
+    "Historical": 60,
+    "Cultural": 60,
+    "Construction": 60,
+    "Material": 60,
+    "Contextual": 60
+  },
+  "question_split": {
+    "train_questions": 350,
+    "val_questions": 80,
+    "test_questions": 70
+  },
+  "audio_corpus_status": {
+    "total_active_audio_files": 700,
+    "clean_synthetic_train_recordings": 350,
+    "augmented_synthetic_train_recordings": 350,
+    "total_training_audio": 700,
+    "human_validation_recordings": 0,
+    "human_validation_assigned_target": 80,
+    "human_testing_recordings": 0,
+    "human_testing_assigned_target": 70,
+    "human_recording_status": "PENDING_COLLECTION"
+  },
+  "acoustic_parameters": {
+    "sampling_rate_hz": 16000,
+    "channels": "mono",
+    "format": "PCM 16-bit WAV",
+    "total_duration_seconds": 2942.33,
+    "total_duration_hours": 0.817,
+    "mean_duration_seconds": 4.2,
+    "min_duration_seconds": 1.98,
+    "max_duration_seconds": 7.58,
+    "std_duration_seconds": 0.97
+  },
+  "speaker_profiles": {
+    "total_synthetic_speakers": 6,
+    "synthetic_speaker_ids": [
+      "SPK_SYNTH_01",
+      "SPK_SYNTH_02",
+      "SPK_SYNTH_03",
+      "SPK_SYNTH_04",
+      "SPK_SYNTH_05",
+      "SPK_SYNTH_06"
+    ],
+    "primary_locale": "en-IN (Indian English)",
+    "human_speakers_registered": 0
+  },
+  "augmentation_families": {
+    "none": 350,
+    "background_crowd_noise": 50,
+    "white_noise": 50,
+    "wind_noise": 50,
+    "speed_variation": 50,
+    "pitch_shift": 50,
+    "reverberation": 50,
+    "random_gain": 50
+  },
+  "hf_compatibility": {
+    "features": [
+      "audio",
+      "input_features",
+      "labels"
+    ],
+    "sampling_rate": 16000,
+    "compatible_processors": [
+      "WhisperProcessor",
+      "WhisperFeatureExtractor",
+      "WhisperTokenizer"
+    ],
+    "whisper_input_mel_bins": 80
+  }
+}

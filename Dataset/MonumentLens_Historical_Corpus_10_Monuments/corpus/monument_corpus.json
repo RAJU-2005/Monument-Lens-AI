@@ -1,0 +1,174 @@
+[
+  {
+    "monument_id": "MON001",
+    "folder_label": "Charminar",
+    "canonical_name": "Charminar",
+    "aliases": [
+      "Charminar"
+    ],
+    "location": "Hyderabad, Telangana, India",
+    "period": "Late 16th century",
+    "associated_ruler_or_dynasty": "Qutb Shahi dynasty; commonly associated with Muhammad Quli Qutb Shah",
+    "architectural_style": "Indo-Islamic architecture",
+    "historical_passage": "Charminar is a landmark monument in the historic centre of Hyderabad, Telangana. It is associated with the Qutb Shahi period and is commonly dated to 1591, during the rule of Muhammad Quli Qutb Shah. Its name means “Four Minarets,” referring to the four prominent towers attached to the structure. It stands within Hyderabad’s historic urban fabric and is an important symbol of the city. For precise construction details and interpretations of its original purpose, consult a monument-specific heritage source rather than treating popular accounts as settled fact.",
+    "source_url": "https://whc.unesco.org/en/statesparties/IN",
+    "source_note": "UNESCO India page provides broader tentative-list context, not a monument-specific history; verify date and patron.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON002",
+    "folder_label": "GoldenTemple_Amristar",
+    "canonical_name": "Golden Temple (Harmandir Sahib)",
+    "aliases": [
+      "Golden Temple (Harmandir Sahib)",
+      "Harmandir Sahib",
+      "Sri Darbar Sahib"
+    ],
+    "location": "Amritsar, Punjab, India",
+    "period": "Historic Sikh shrine; gilding associated with the 19th century",
+    "associated_ruler_or_dynasty": "Sikh Gurus; Maharaja Ranjit Singh supported gilding and embellishment",
+    "architectural_style": "Sikh sacred architecture",
+    "historical_passage": "The Golden Temple, also known as Harmandir Sahib, is a major Sikh shrine in Amritsar, Punjab. The District Amritsar tourism page describes it as one of Sikhism’s most sacred pilgrimage sites. The site is associated with Guru Ram Das and the development of Amritsar; the pool around the shrine is central to the sacred complex. The same official page states that Maharaja Ranjit Singh had the upper portion gilded with gold leaf. Its religious significance should be described respectfully and not reduced to its exterior appearance alone.",
+    "source_url": "https://amritsar.nic.in/places-of-interest/",
+    "source_note": "Official District Amritsar, Government of Punjab page.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON003",
+    "folder_label": "GolGumbaz",
+    "canonical_name": "Gol Gumbaz",
+    "aliases": [
+      "Gol Gumbaz"
+    ],
+    "location": "Vijayapura (Bijapur), Karnataka, India",
+    "period": "17th century",
+    "associated_ruler_or_dynasty": "Adil Shahi dynasty; mausoleum of Sultan Muhammad Adil Shah",
+    "architectural_style": "Deccan Indo-Islamic architecture",
+    "historical_passage": "Gol Gumbaz is the mausoleum of Sultan Muhammad Adil Shah in Vijayapura, Karnataka, a city that flourished under the Adil Shahi dynasty. Karnataka Tourism highlights the monument’s enormous dome and its famous whispering gallery, where faint sounds can be heard around the gallery because of the building’s acoustics. Its massing, dome, corner towers and large internal space make it a distinctive example of Deccan-era monumental architecture. For exact completion dates, prefer a dedicated archaeological or government heritage source.",
+    "source_url": "https://karnatakatourism.org/en/destinations/vijayapura/",
+    "source_note": "Official Karnataka Tourism destination page.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON004",
+    "folder_label": "HawaMahal",
+    "canonical_name": "Hawa Mahal",
+    "aliases": [
+      "Hawa Mahal",
+      "Palace of Winds",
+      "Hawa Mahal Jaipur"
+    ],
+    "location": "Jaipur, Rajasthan, India",
+    "period": "1799",
+    "associated_ruler_or_dynasty": "Maharaja Sawai Pratap Singh; Kachwaha Rajput court",
+    "architectural_style": "Rajput architecture with Mughal influences",
+    "historical_passage": "Hawa Mahal, or the “Palace of Winds,” is a five-storey palace façade in Jaipur, Rajasthan. Rajasthan Tourism states that Maharaja Sawai Pratap Singh built it in 1799 and attributes its design to architect Lal Chand Usta. Its numerous small windows and jharokhas allowed women of the royal household to observe street life and processions while remaining screened from public view. The repeated openings also encourage air circulation. The structure is associated with Jaipur’s historic royal city and blends Rajput and Mughal architectural features.",
+    "source_url": "https://www.tourism.rajasthan.gov.in/jaipur.html",
+    "source_note": "Official Rajasthan Tourism page.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON005",
+    "folder_label": "IndiaGate",
+    "canonical_name": "India Gate",
+    "aliases": [
+      "India Gate"
+    ],
+    "location": "New Delhi, India",
+    "period": "Early 20th century; inaugurated in 1931",
+    "associated_ruler_or_dynasty": "British Indian period; designed by Edwin Lutyens",
+    "architectural_style": "War memorial arch in a classical monumental style",
+    "historical_passage": "India Gate is a war memorial located along the ceremonial axis of New Delhi. It commemorates Indian soldiers who died in the First World War and the Third Anglo-Afghan War. The memorial was designed by architect Edwin Lutyens and inaugurated in 1931. Its monumental sandstone arch and inscriptions distinguish it from the historic forts and religious monuments in this dataset. In the modern period, the surrounding area has become a prominent public and national commemorative space.",
+    "source_url": "https://www.indiaculture.gov.in/",
+    "source_note": "General Ministry of Culture portal; replace with a specific official India Gate/ASI source before final deployment.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON006",
+    "folder_label": "MysorePalace",
+    "canonical_name": "Mysore Palace (Amba Vilas Palace)",
+    "aliases": [
+      "Mysore Palace (Amba Vilas Palace)",
+      "Amba Vilas Palace",
+      "Mysuru Palace"
+    ],
+    "location": "Mysuru, Karnataka, India",
+    "period": "Current palace completed in the early 20th century",
+    "associated_ruler_or_dynasty": "Wadiyar dynasty",
+    "architectural_style": "Indo-Saracenic architecture with Hindu, Muslim, Rajput and Gothic influences",
+    "historical_passage": "Mysore Palace, also called Amba Vilas Palace, is the historic royal palace of Mysuru and is associated with the Wadiyar dynasty. The present palace replaced an earlier palace structure and was completed in the early 20th century. Its architecture is commonly described as Indo-Saracenic, combining elements drawn from several traditions. The palace is known for its domes, arches, richly decorated interiors and ceremonial halls. Historical answers should distinguish the present palace from earlier structures on the site.",
+    "source_url": "https://karnatakatourism.org/",
+    "source_note": "General Karnataka Tourism portal; replace with a monument-specific official source.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON007",
+    "folder_label": "QutubMinar",
+    "canonical_name": "Qutb Minar",
+    "aliases": [
+      "Qutb Minar",
+      "Qutub Minar",
+      "Qutab Minar"
+    ],
+    "location": "Delhi, India",
+    "period": "Construction began in 1199; additions continued in later reigns",
+    "associated_ruler_or_dynasty": "Delhi Sultanate; Qutbu'd-Din Aibak and Iltutmish",
+    "architectural_style": "Early Indo-Islamic architecture",
+    "historical_passage": "Qutb Minar is a red-and-buff sandstone tower in Delhi and the centrepiece of the Qutb complex. Delhi Tourism states that Qutbu'd-Din Aibak laid its foundation in 1199 and raised the first storey; three additional storeys were added by his successor Iltutmish. The tower is approximately 72.5 metres high and features projecting balconies and bands of inscriptions and ornament. The wider complex contains other historically significant structures, including the Quwwat-ul-Islam Mosque and Alai Darwaza. Its construction and repairs span more than one ruler and period.",
+    "source_url": "https://www.delhitourism.gov.in/tourist_place/qutab_minar.html",
+    "source_note": "Official Delhi Tourism page.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON008",
+    "folder_label": "RedFort",
+    "canonical_name": "Red Fort (Lal Qila)",
+    "aliases": [
+      "Red Fort (Lal Qila)",
+      "Lal Qila",
+      "Red Fort Delhi"
+    ],
+    "location": "Delhi, India",
+    "period": "17th century; associated with Shah Jahan's new capital",
+    "associated_ruler_or_dynasty": "Mughal Empire; Shah Jahan",
+    "architectural_style": "Mughal architecture combining Persian, Timurid and Indian traditions",
+    "historical_passage": "The Red Fort Complex was built as the palace fort of Shahjahanabad, the new capital established by Mughal emperor Shah Jahan. UNESCO describes the complex as a culmination of Mughal architectural development, with red sandstone walls, palace pavilions and a water channel known as the Nahr-i-Behisht, or Stream of Paradise. The planning and design combine Persian, Timurid and Hindu architectural traditions and influenced later buildings and gardens in the region. The fort also has layered later history, including British military occupation and its continuing role in public commemorations of Indian independence.",
+    "source_url": "https://whc.unesco.org/en/list/231/",
+    "source_note": "UNESCO World Heritage Centre, Red Fort Complex.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON009",
+    "folder_label": "StoneChariot_Hampi",
+    "canonical_name": "Stone Chariot, Vittala Temple Complex",
+    "aliases": [
+      "Stone Chariot, Vittala Temple Complex",
+      "Hampi Stone Chariot",
+      "Vittala Temple stone chariot"
+    ],
+    "location": "Hampi, Karnataka, India",
+    "period": "Vijayanagara period; Hampi's principal monumental development spans the 14th–16th centuries",
+    "associated_ruler_or_dynasty": "Vijayanagara Empire",
+    "architectural_style": "Vijayanagara / Dravidian temple architecture",
+    "historical_passage": "The Stone Chariot is a granite ratha-shaped Garuda shrine within the Vittala Temple complex at Hampi, Karnataka. UNESCO’s description of the Group of Monuments at Hampi identifies the Vitthala temple as a major expression of Vijayanagara temple architecture and describes its Garuda shrine as fashioned as a granite ratha. The chariot is part of a larger sacred complex that includes mandapas, gopurams, a bazaar street and water structures. It is a sculptural shrine integrated into the temple setting, not a movable vehicle.",
+    "source_url": "https://whc.unesco.org/en/list/241/",
+    "source_note": "UNESCO World Heritage Centre, Group of Monuments at Hampi.",
+    "confidence": "high"
+  },
+  {
+    "monument_id": "MON010",
+    "folder_label": "TajMahal",
+    "canonical_name": "Taj Mahal",
+    "aliases": [
+      "Taj Mahal"
+    ],
+    "location": "Agra, Uttar Pradesh, India",
+    "period": "17th century; built between 1631 and 1648 according to the Ministry of Culture",
+    "associated_ruler_or_dynasty": "Mughal Empire; commissioned by Shah Jahan",
+    "architectural_style": "Mughal architecture blending Persian, Islamic and Indian influences",
+    "historical_passage": "The Taj Mahal is a white-marble mausoleum on the banks of the Yamuna River in Agra, Uttar Pradesh. India’s Ministry of Culture states that Emperor Shah Jahan commissioned it in memory of Mumtaz Mahal and that it was built between 1631 and 1648. Its design includes a symmetrical composition, a central domed mausoleum, Persian-style gardens and pietra dura inlay using semi-precious stones. The Taj Mahal is a UNESCO World Heritage Site and a major achievement of Mughal architecture. Its historical function as a tomb should be included alongside popular descriptions of it as a symbol of love.",
+    "source_url": "https://culture.gov.in/taj-mahal",
+    "source_note": "Government of India, Ministry of Culture.",
+    "confidence": "high"
+  }
+]

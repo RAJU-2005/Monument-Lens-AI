@@ -1,0 +1,351 @@
+audio_id,transcript,monument_id,split
+AUD_SYN_0001,Who commissioned or built Charminar?,MON001,train
+AUD_SYN_0002,In which century or time period was Charminar erected?,MON001,train
+AUD_SYN_0003,What dynasty or ruling empire is Charminar associated with?,MON001,train
+AUD_SYN_0004,What major historical event or milestone led to the construction of Charminar?,MON001,train
+AUD_SYN_0005,What architectural style does Charminar represent?,MON001,train
+AUD_SYN_0006,What distinctive design elements or arches characterize Charminar?,MON001,train
+AUD_SYN_0007,How tall are the minarets or towers of Charminar?,MON001,train
+AUD_SYN_0008,Does Charminar incorporate Indo-Islamic or Dravidian features?,MON001,train
+AUD_SYN_0009,Describe the symmetry and layout of Charminar.,MON001,train
+AUD_SYN_0010,In which city and state of India is Charminar located?,MON001,train
+AUD_SYN_0011,What are the approximate geographic coordinates of Charminar?,MON001,train
+AUD_SYN_0012,Which river or water body flows near Charminar?,MON001,train
+AUD_SYN_0013,Is Charminar situated in North India or South India?,MON001,train
+AUD_SYN_0014,What cultural or religious significance does Charminar hold?,MON001,train
+AUD_SYN_0015,Is Charminar recognized as an official UNESCO World Heritage Site?,MON001,train
+AUD_SYN_0016,What festivals or national celebrations are observed at Charminar?,MON001,train
+AUD_SYN_0017,What folklore or legendary stories are associated with Charminar?,MON001,train
+AUD_SYN_0018,Is Charminar dedicated to Greek mythological deities?,MON001,train
+AUD_SYN_0019,How long did it take to complete the construction of Charminar?,MON001,train
+AUD_SYN_0020,How many artisans or workers contributed to the building of Charminar?,MON001,train
+AUD_SYN_0021,What engineering innovations were employed in Charminar?,MON001,train
+AUD_SYN_0022,What foundation techniques were used to support Charminar?,MON001,train
+AUD_SYN_0023,What primary building materials were used in Charminar?,MON001,train
+AUD_SYN_0024,"Was Charminar constructed using white marble, red sandstone, or granite?",MON001,train
+AUD_SYN_0025,Where were the building stones for Charminar quarried from?,MON001,train
+AUD_SYN_0026,Does Charminar feature intricate inlay work or pietra dura?,MON001,train
+AUD_SYN_0027,Is the dome of Charminar coated with synthetic titanium alloy?,MON001,train
+AUD_SYN_0028,What other heritage monuments should I visit near Charminar?,MON001,train
+AUD_SYN_0029,What is the best time of day and season to visit Charminar?,MON001,train
+AUD_SYN_0030,Can you recommend monuments with similar architecture to Charminar in India?,MON001,train
+AUD_SYN_0031,Are there museum galleries or sound and light shows at Charminar?,MON001,train
+AUD_SYN_0032,What photography vantage point offers the best perspective of Charminar?,MON001,train
+AUD_SYN_0033,"Based on the image shown, which famous Indian monument am I viewing?",MON001,train
+AUD_SYN_0034,What prominent structural elements are highlighted in this photograph?,MON001,train
+AUD_SYN_0035,What visual cues in this frame identify this specific heritage structure?,MON001,train
+AUD_SYN_0036,Who commissioned or built Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0037,In which century or time period was Golden Temple (Harmandir Sahib) erected?,MON002,train
+AUD_SYN_0038,What dynasty or ruling empire is Golden Temple (Harmandir Sahib) associated with?,MON002,train
+AUD_SYN_0039,What major historical event or milestone led to the construction of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0040,What architectural style does Golden Temple (Harmandir Sahib) represent?,MON002,train
+AUD_SYN_0041,What distinctive design elements or arches characterize Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0042,How tall are the minarets or towers of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0043,Does Golden Temple (Harmandir Sahib) incorporate Indo-Islamic or Dravidian features?,MON002,train
+AUD_SYN_0044,Describe the symmetry and layout of Golden Temple (Harmandir Sahib).,MON002,train
+AUD_SYN_0045,In which city and state of India is Golden Temple (Harmandir Sahib) located?,MON002,train
+AUD_SYN_0046,What are the approximate geographic coordinates of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0047,Which river or water body flows near Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0048,Is Golden Temple (Harmandir Sahib) situated in North India or South India?,MON002,train
+AUD_SYN_0049,What cultural or religious significance does Golden Temple (Harmandir Sahib) hold?,MON002,train
+AUD_SYN_0050,Is Golden Temple (Harmandir Sahib) recognized as an official UNESCO World Heritage Site?,MON002,train
+AUD_SYN_0051,What festivals or national celebrations are observed at Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0052,What folklore or legendary stories are associated with Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0053,Is Golden Temple (Harmandir Sahib) dedicated to Greek mythological deities?,MON002,train
+AUD_SYN_0054,How long did it take to complete the construction of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0055,How many artisans or workers contributed to the building of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0056,What engineering innovations were employed in Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0057,What foundation techniques were used to support Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0058,What primary building materials were used in Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0059,"Was Golden Temple (Harmandir Sahib) constructed using white marble, red sandstone, or granite?",MON002,train
+AUD_SYN_0060,Where were the building stones for Golden Temple (Harmandir Sahib) quarried from?,MON002,train
+AUD_SYN_0061,Does Golden Temple (Harmandir Sahib) feature intricate inlay work or pietra dura?,MON002,train
+AUD_SYN_0062,Is the dome of Golden Temple (Harmandir Sahib) coated with synthetic titanium alloy?,MON002,train
+AUD_SYN_0063,What other heritage monuments should I visit near Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0064,What is the best time of day and season to visit Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0065,Can you recommend monuments with similar architecture to Golden Temple (Harmandir Sahib) in India?,MON002,train
+AUD_SYN_0066,Are there museum galleries or sound and light shows at Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0067,What photography vantage point offers the best perspective of Golden Temple (Harmandir Sahib)?,MON002,train
+AUD_SYN_0068,"Based on the image shown, which famous Indian monument am I viewing?",MON002,train
+AUD_SYN_0069,What prominent structural elements are highlighted in this photograph?,MON002,train
+AUD_SYN_0070,What visual cues in this frame identify this specific heritage structure?,MON002,train
+AUD_SYN_0071,Who commissioned or built Gol Gumbaz?,MON003,train
+AUD_SYN_0072,In which century or time period was Gol Gumbaz erected?,MON003,train
+AUD_SYN_0073,What dynasty or ruling empire is Gol Gumbaz associated with?,MON003,train
+AUD_SYN_0074,What major historical event or milestone led to the construction of Gol Gumbaz?,MON003,train
+AUD_SYN_0075,What architectural style does Gol Gumbaz represent?,MON003,train
+AUD_SYN_0076,What distinctive design elements or arches characterize Gol Gumbaz?,MON003,train
+AUD_SYN_0077,How tall are the minarets or towers of Gol Gumbaz?,MON003,train
+AUD_SYN_0078,Does Gol Gumbaz incorporate Indo-Islamic or Dravidian features?,MON003,train
+AUD_SYN_0079,Describe the symmetry and layout of Gol Gumbaz.,MON003,train
+AUD_SYN_0080,In which city and state of India is Gol Gumbaz located?,MON003,train
+AUD_SYN_0081,What are the approximate geographic coordinates of Gol Gumbaz?,MON003,train
+AUD_SYN_0082,Which river or water body flows near Gol Gumbaz?,MON003,train
+AUD_SYN_0083,Is Gol Gumbaz situated in North India or South India?,MON003,train
+AUD_SYN_0084,What cultural or religious significance does Gol Gumbaz hold?,MON003,train
+AUD_SYN_0085,Is Gol Gumbaz recognized as an official UNESCO World Heritage Site?,MON003,train
+AUD_SYN_0086,What festivals or national celebrations are observed at Gol Gumbaz?,MON003,train
+AUD_SYN_0087,What folklore or legendary stories are associated with Gol Gumbaz?,MON003,train
+AUD_SYN_0088,Is Gol Gumbaz dedicated to Greek mythological deities?,MON003,train
+AUD_SYN_0089,How long did it take to complete the construction of Gol Gumbaz?,MON003,train
+AUD_SYN_0090,How many artisans or workers contributed to the building of Gol Gumbaz?,MON003,train
+AUD_SYN_0091,What engineering innovations were employed in Gol Gumbaz?,MON003,train
+AUD_SYN_0092,What foundation techniques were used to support Gol Gumbaz?,MON003,train
+AUD_SYN_0093,What primary building materials were used in Gol Gumbaz?,MON003,train
+AUD_SYN_0094,"Was Gol Gumbaz constructed using white marble, red sandstone, or granite?",MON003,train
+AUD_SYN_0095,Where were the building stones for Gol Gumbaz quarried from?,MON003,train
+AUD_SYN_0096,Does Gol Gumbaz feature intricate inlay work or pietra dura?,MON003,train
+AUD_SYN_0097,Is the dome of Gol Gumbaz coated with synthetic titanium alloy?,MON003,train
+AUD_SYN_0098,What other heritage monuments should I visit near Gol Gumbaz?,MON003,train
+AUD_SYN_0099,What is the best time of day and season to visit Gol Gumbaz?,MON003,train
+AUD_SYN_0100,Can you recommend monuments with similar architecture to Gol Gumbaz in India?,MON003,train
+AUD_SYN_0101,Are there museum galleries or sound and light shows at Gol Gumbaz?,MON003,train
+AUD_SYN_0102,What photography vantage point offers the best perspective of Gol Gumbaz?,MON003,train
+AUD_SYN_0103,"Based on the image shown, which famous Indian monument am I viewing?",MON003,train
+AUD_SYN_0104,What prominent structural elements are highlighted in this photograph?,MON003,train
+AUD_SYN_0105,What visual cues in this frame identify this specific heritage structure?,MON003,train
+AUD_SYN_0106,Who commissioned or built Hawa Mahal?,MON004,train
+AUD_SYN_0107,In which century or time period was Hawa Mahal erected?,MON004,train
+AUD_SYN_0108,What dynasty or ruling empire is Hawa Mahal associated with?,MON004,train
+AUD_SYN_0109,What major historical event or milestone led to the construction of Hawa Mahal?,MON004,train
+AUD_SYN_0110,What architectural style does Hawa Mahal represent?,MON004,train
+AUD_SYN_0111,What distinctive design elements or arches characterize Hawa Mahal?,MON004,train
+AUD_SYN_0112,How tall are the minarets or towers of Hawa Mahal?,MON004,train
+AUD_SYN_0113,Does Hawa Mahal incorporate Indo-Islamic or Dravidian features?,MON004,train
+AUD_SYN_0114,Describe the symmetry and layout of Hawa Mahal.,MON004,train
+AUD_SYN_0115,In which city and state of India is Hawa Mahal located?,MON004,train
+AUD_SYN_0116,What are the approximate geographic coordinates of Hawa Mahal?,MON004,train
+AUD_SYN_0117,Which river or water body flows near Hawa Mahal?,MON004,train
+AUD_SYN_0118,Is Hawa Mahal situated in North India or South India?,MON004,train
+AUD_SYN_0119,What cultural or religious significance does Hawa Mahal hold?,MON004,train
+AUD_SYN_0120,Is Hawa Mahal recognized as an official UNESCO World Heritage Site?,MON004,train
+AUD_SYN_0121,What festivals or national celebrations are observed at Hawa Mahal?,MON004,train
+AUD_SYN_0122,What folklore or legendary stories are associated with Hawa Mahal?,MON004,train
+AUD_SYN_0123,Is Hawa Mahal dedicated to Greek mythological deities?,MON004,train
+AUD_SYN_0124,How long did it take to complete the construction of Hawa Mahal?,MON004,train
+AUD_SYN_0125,How many artisans or workers contributed to the building of Hawa Mahal?,MON004,train
+AUD_SYN_0126,What engineering innovations were employed in Hawa Mahal?,MON004,train
+AUD_SYN_0127,What foundation techniques were used to support Hawa Mahal?,MON004,train
+AUD_SYN_0128,What primary building materials were used in Hawa Mahal?,MON004,train
+AUD_SYN_0129,"Was Hawa Mahal constructed using white marble, red sandstone, or granite?",MON004,train
+AUD_SYN_0130,Where were the building stones for Hawa Mahal quarried from?,MON004,train
+AUD_SYN_0131,Does Hawa Mahal feature intricate inlay work or pietra dura?,MON004,train
+AUD_SYN_0132,Is the dome of Hawa Mahal coated with synthetic titanium alloy?,MON004,train
+AUD_SYN_0133,What other heritage monuments should I visit near Hawa Mahal?,MON004,train
+AUD_SYN_0134,What is the best time of day and season to visit Hawa Mahal?,MON004,train
+AUD_SYN_0135,Can you recommend monuments with similar architecture to Hawa Mahal in India?,MON004,train
+AUD_SYN_0136,Are there museum galleries or sound and light shows at Hawa Mahal?,MON004,train
+AUD_SYN_0137,What photography vantage point offers the best perspective of Hawa Mahal?,MON004,train
+AUD_SYN_0138,"Based on the image shown, which famous Indian monument am I viewing?",MON004,train
+AUD_SYN_0139,What prominent structural elements are highlighted in this photograph?,MON004,train
+AUD_SYN_0140,What visual cues in this frame identify this specific heritage structure?,MON004,train
+AUD_SYN_0141,Who commissioned or built India Gate?,MON005,train
+AUD_SYN_0142,In which century or time period was India Gate erected?,MON005,train
+AUD_SYN_0143,What dynasty or ruling empire is India Gate associated with?,MON005,train
+AUD_SYN_0144,What major historical event or milestone led to the construction of India Gate?,MON005,train
+AUD_SYN_0145,What architectural style does India Gate represent?,MON005,train
+AUD_SYN_0146,What distinctive design elements or arches characterize India Gate?,MON005,train
+AUD_SYN_0147,How tall are the minarets or towers of India Gate?,MON005,train
+AUD_SYN_0148,Does India Gate incorporate Indo-Islamic or Dravidian features?,MON005,train
+AUD_SYN_0149,Describe the symmetry and layout of India Gate.,MON005,train
+AUD_SYN_0150,In which city and state of India is India Gate located?,MON005,train
+AUD_SYN_0151,What are the approximate geographic coordinates of India Gate?,MON005,train
+AUD_SYN_0152,Which river or water body flows near India Gate?,MON005,train
+AUD_SYN_0153,Is India Gate situated in North India or South India?,MON005,train
+AUD_SYN_0154,What cultural or religious significance does India Gate hold?,MON005,train
+AUD_SYN_0155,Is India Gate recognized as an official UNESCO World Heritage Site?,MON005,train
+AUD_SYN_0156,What festivals or national celebrations are observed at India Gate?,MON005,train
+AUD_SYN_0157,What folklore or legendary stories are associated with India Gate?,MON005,train
+AUD_SYN_0158,Is India Gate dedicated to Greek mythological deities?,MON005,train
+AUD_SYN_0159,How long did it take to complete the construction of India Gate?,MON005,train
+AUD_SYN_0160,How many artisans or workers contributed to the building of India Gate?,MON005,train
+AUD_SYN_0161,What engineering innovations were employed in India Gate?,MON005,train
+AUD_SYN_0162,What foundation techniques were used to support India Gate?,MON005,train
+AUD_SYN_0163,What primary building materials were used in India Gate?,MON005,train
+AUD_SYN_0164,"Was India Gate constructed using white marble, red sandstone, or granite?",MON005,train
+AUD_SYN_0165,Where were the building stones for India Gate quarried from?,MON005,train
+AUD_SYN_0166,Does India Gate feature intricate inlay work or pietra dura?,MON005,train
+AUD_SYN_0167,Is the dome of India Gate coated with synthetic titanium alloy?,MON005,train
+AUD_SYN_0168,What other heritage monuments should I visit near India Gate?,MON005,train
+AUD_SYN_0169,What is the best time of day and season to visit India Gate?,MON005,train
+AUD_SYN_0170,Can you recommend monuments with similar architecture to India Gate in India?,MON005,train
+AUD_SYN_0171,Are there museum galleries or sound and light shows at India Gate?,MON005,train
+AUD_SYN_0172,What photography vantage point offers the best perspective of India Gate?,MON005,train
+AUD_SYN_0173,"Based on the image shown, which famous Indian monument am I viewing?",MON005,train
+AUD_SYN_0174,What prominent structural elements are highlighted in this photograph?,MON005,train
+AUD_SYN_0175,What visual cues in this frame identify this specific heritage structure?,MON005,train
+AUD_SYN_0176,Who commissioned or built Mysore Palace?,MON006,train
+AUD_SYN_0177,In which century or time period was Mysore Palace erected?,MON006,train
+AUD_SYN_0178,What dynasty or ruling empire is Mysore Palace associated with?,MON006,train
+AUD_SYN_0179,What major historical event or milestone led to the construction of Mysore Palace?,MON006,train
+AUD_SYN_0180,What architectural style does Mysore Palace represent?,MON006,train
+AUD_SYN_0181,What distinctive design elements or arches characterize Mysore Palace?,MON006,train
+AUD_SYN_0182,How tall are the minarets or towers of Mysore Palace?,MON006,train
+AUD_SYN_0183,Does Mysore Palace incorporate Indo-Islamic or Dravidian features?,MON006,train
+AUD_SYN_0184,Describe the symmetry and layout of Mysore Palace.,MON006,train
+AUD_SYN_0185,In which city and state of India is Mysore Palace located?,MON006,train
+AUD_SYN_0186,What are the approximate geographic coordinates of Mysore Palace?,MON006,train
+AUD_SYN_0187,Which river or water body flows near Mysore Palace?,MON006,train
+AUD_SYN_0188,Is Mysore Palace situated in North India or South India?,MON006,train
+AUD_SYN_0189,What cultural or religious significance does Mysore Palace hold?,MON006,train
+AUD_SYN_0190,Is Mysore Palace recognized as an official UNESCO World Heritage Site?,MON006,train
+AUD_SYN_0191,What festivals or national celebrations are observed at Mysore Palace?,MON006,train
+AUD_SYN_0192,What folklore or legendary stories are associated with Mysore Palace?,MON006,train
+AUD_SYN_0193,Is Mysore Palace dedicated to Greek mythological deities?,MON006,train
+AUD_SYN_0194,How long did it take to complete the construction of Mysore Palace?,MON006,train
+AUD_SYN_0195,How many artisans or workers contributed to the building of Mysore Palace?,MON006,train
+AUD_SYN_0196,What engineering innovations were employed in Mysore Palace?,MON006,train
+AUD_SYN_0197,What foundation techniques were used to support Mysore Palace?,MON006,train
+AUD_SYN_0198,What primary building materials were used in Mysore Palace?,MON006,train
+AUD_SYN_0199,"Was Mysore Palace constructed using white marble, red sandstone, or granite?",MON006,train
+AUD_SYN_0200,Where were the building stones for Mysore Palace quarried from?,MON006,train
+AUD_SYN_0201,Does Mysore Palace feature intricate inlay work or pietra dura?,MON006,train
+AUD_SYN_0202,Is the dome of Mysore Palace coated with synthetic titanium alloy?,MON006,train
+AUD_SYN_0203,What other heritage monuments should I visit near Mysore Palace?,MON006,train
+AUD_SYN_0204,What is the best time of day and season to visit Mysore Palace?,MON006,train
+AUD_SYN_0205,Can you recommend monuments with similar architecture to Mysore Palace in India?,MON006,train
+AUD_SYN_0206,Are there museum galleries or sound and light shows at Mysore Palace?,MON006,train
+AUD_SYN_0207,What photography vantage point offers the best perspective of Mysore Palace?,MON006,train
+AUD_SYN_0208,"Based on the image shown, which famous Indian monument am I viewing?",MON006,train
+AUD_SYN_0209,What prominent structural elements are highlighted in this photograph?,MON006,train
+AUD_SYN_0210,What visual cues in this frame identify this specific heritage structure?,MON006,train
+AUD_SYN_0211,Who commissioned or built Qutub Minar?,MON007,train
+AUD_SYN_0212,In which century or time period was Qutub Minar erected?,MON007,train
+AUD_SYN_0213,What dynasty or ruling empire is Qutub Minar associated with?,MON007,train
+AUD_SYN_0214,What major historical event or milestone led to the construction of Qutub Minar?,MON007,train
+AUD_SYN_0215,What architectural style does Qutub Minar represent?,MON007,train
+AUD_SYN_0216,What distinctive design elements or arches characterize Qutub Minar?,MON007,train
+AUD_SYN_0217,How tall are the minarets or towers of Qutub Minar?,MON007,train
+AUD_SYN_0218,Does Qutub Minar incorporate Indo-Islamic or Dravidian features?,MON007,train
+AUD_SYN_0219,Describe the symmetry and layout of Qutub Minar.,MON007,train
+AUD_SYN_0220,In which city and state of India is Qutub Minar located?,MON007,train
+AUD_SYN_0221,What are the approximate geographic coordinates of Qutub Minar?,MON007,train
+AUD_SYN_0222,Which river or water body flows near Qutub Minar?,MON007,train
+AUD_SYN_0223,Is Qutub Minar situated in North India or South India?,MON007,train
+AUD_SYN_0224,What cultural or religious significance does Qutub Minar hold?,MON007,train
+AUD_SYN_0225,Is Qutub Minar recognized as an official UNESCO World Heritage Site?,MON007,train
+AUD_SYN_0226,What festivals or national celebrations are observed at Qutub Minar?,MON007,train
+AUD_SYN_0227,What folklore or legendary stories are associated with Qutub Minar?,MON007,train
+AUD_SYN_0228,Is Qutub Minar dedicated to Greek mythological deities?,MON007,train
+AUD_SYN_0229,How long did it take to complete the construction of Qutub Minar?,MON007,train
+AUD_SYN_0230,How many artisans or workers contributed to the building of Qutub Minar?,MON007,train
+AUD_SYN_0231,What engineering innovations were employed in Qutub Minar?,MON007,train
+AUD_SYN_0232,What foundation techniques were used to support Qutub Minar?,MON007,train
+AUD_SYN_0233,What primary building materials were used in Qutub Minar?,MON007,train
+AUD_SYN_0234,"Was Qutub Minar constructed using white marble, red sandstone, or granite?",MON007,train
+AUD_SYN_0235,Where were the building stones for Qutub Minar quarried from?,MON007,train
+AUD_SYN_0236,Does Qutub Minar feature intricate inlay work or pietra dura?,MON007,train
+AUD_SYN_0237,Is the dome of Qutub Minar coated with synthetic titanium alloy?,MON007,train
+AUD_SYN_0238,What other heritage monuments should I visit near Qutub Minar?,MON007,train
+AUD_SYN_0239,What is the best time of day and season to visit Qutub Minar?,MON007,train
+AUD_SYN_0240,Can you recommend monuments with similar architecture to Qutub Minar in India?,MON007,train
+AUD_SYN_0241,Are there museum galleries or sound and light shows at Qutub Minar?,MON007,train
+AUD_SYN_0242,What photography vantage point offers the best perspective of Qutub Minar?,MON007,train
+AUD_SYN_0243,"Based on the image shown, which famous Indian monument am I viewing?",MON007,train
+AUD_SYN_0244,What prominent structural elements are highlighted in this photograph?,MON007,train
+AUD_SYN_0245,What visual cues in this frame identify this specific heritage structure?,MON007,train
+AUD_SYN_0246,Who commissioned or built Red Fort?,MON008,train
+AUD_SYN_0247,In which century or time period was Red Fort erected?,MON008,train
+AUD_SYN_0248,What dynasty or ruling empire is Red Fort associated with?,MON008,train
+AUD_SYN_0249,What major historical event or milestone led to the construction of Red Fort?,MON008,train
+AUD_SYN_0250,What architectural style does Red Fort represent?,MON008,train
+AUD_SYN_0251,What distinctive design elements or arches characterize Red Fort?,MON008,train
+AUD_SYN_0252,How tall are the minarets or towers of Red Fort?,MON008,train
+AUD_SYN_0253,Does Red Fort incorporate Indo-Islamic or Dravidian features?,MON008,train
+AUD_SYN_0254,Describe the symmetry and layout of Red Fort.,MON008,train
+AUD_SYN_0255,In which city and state of India is Red Fort located?,MON008,train
+AUD_SYN_0256,What are the approximate geographic coordinates of Red Fort?,MON008,train
+AUD_SYN_0257,Which river or water body flows near Red Fort?,MON008,train
+AUD_SYN_0258,Is Red Fort situated in North India or South India?,MON008,train
+AUD_SYN_0259,What cultural or religious significance does Red Fort hold?,MON008,train
+AUD_SYN_0260,Is Red Fort recognized as an official UNESCO World Heritage Site?,MON008,train
+AUD_SYN_0261,What festivals or national celebrations are observed at Red Fort?,MON008,train
+AUD_SYN_0262,What folklore or legendary stories are associated with Red Fort?,MON008,train
+AUD_SYN_0263,Is Red Fort dedicated to Greek mythological deities?,MON008,train
+AUD_SYN_0264,How long did it take to complete the construction of Red Fort?,MON008,train
+AUD_SYN_0265,How many artisans or workers contributed to the building of Red Fort?,MON008,train
+AUD_SYN_0266,What engineering innovations were employed in Red Fort?,MON008,train
+AUD_SYN_0267,What foundation techniques were used to support Red Fort?,MON008,train
+AUD_SYN_0268,What primary building materials were used in Red Fort?,MON008,train
+AUD_SYN_0269,"Was Red Fort constructed using white marble, red sandstone, or granite?",MON008,train
+AUD_SYN_0270,Where were the building stones for Red Fort quarried from?,MON008,train
+AUD_SYN_0271,Does Red Fort feature intricate inlay work or pietra dura?,MON008,train
+AUD_SYN_0272,Is the dome of Red Fort coated with synthetic titanium alloy?,MON008,train
+AUD_SYN_0273,What other heritage monuments should I visit near Red Fort?,MON008,train
+AUD_SYN_0274,What is the best time of day and season to visit Red Fort?,MON008,train
+AUD_SYN_0275,Can you recommend monuments with similar architecture to Red Fort in India?,MON008,train
+AUD_SYN_0276,Are there museum galleries or sound and light shows at Red Fort?,MON008,train
+AUD_SYN_0277,What photography vantage point offers the best perspective of Red Fort?,MON008,train
+AUD_SYN_0278,"Based on the image shown, which famous Indian monument am I viewing?",MON008,train
+AUD_SYN_0279,What prominent structural elements are highlighted in this photograph?,MON008,train
+AUD_SYN_0280,What visual cues in this frame identify this specific heritage structure?,MON008,train
+AUD_SYN_0281,Who commissioned or built Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0282,In which century or time period was Stone Chariot at Vijaya Vittala Temple erected?,MON009,train
+AUD_SYN_0283,What dynasty or ruling empire is Stone Chariot at Vijaya Vittala Temple associated with?,MON009,train
+AUD_SYN_0284,What major historical event or milestone led to the construction of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0285,What architectural style does Stone Chariot at Vijaya Vittala Temple represent?,MON009,train
+AUD_SYN_0286,What distinctive design elements or arches characterize Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0287,How tall are the minarets or towers of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0288,Does Stone Chariot at Vijaya Vittala Temple incorporate Indo-Islamic or Dravidian features?,MON009,train
+AUD_SYN_0289,Describe the symmetry and layout of Stone Chariot at Vijaya Vittala Temple.,MON009,train
+AUD_SYN_0290,In which city and state of India is Stone Chariot at Vijaya Vittala Temple located?,MON009,train
+AUD_SYN_0291,What are the approximate geographic coordinates of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0292,Which river or water body flows near Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0293,Is Stone Chariot at Vijaya Vittala Temple situated in North India or South India?,MON009,train
+AUD_SYN_0294,What cultural or religious significance does Stone Chariot at Vijaya Vittala Temple hold?,MON009,train
+AUD_SYN_0295,Is Stone Chariot at Vijaya Vittala Temple recognized as an official UNESCO World Heritage Site?,MON009,train
+AUD_SYN_0296,What festivals or national celebrations are observed at Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0297,What folklore or legendary stories are associated with Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0298,Is Stone Chariot at Vijaya Vittala Temple dedicated to Greek mythological deities?,MON009,train
+AUD_SYN_0299,How long did it take to complete the construction of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0300,How many artisans or workers contributed to the building of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0301,What engineering innovations were employed in Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0302,What foundation techniques were used to support Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0303,What primary building materials were used in Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0304,"Was Stone Chariot at Vijaya Vittala Temple constructed using white marble, red sandstone, or granite?",MON009,train
+AUD_SYN_0305,Where were the building stones for Stone Chariot at Vijaya Vittala Temple quarried from?,MON009,train
+AUD_SYN_0306,Does Stone Chariot at Vijaya Vittala Temple feature intricate inlay work or pietra dura?,MON009,train
+AUD_SYN_0307,Is the dome of Stone Chariot at Vijaya Vittala Temple coated with synthetic titanium alloy?,MON009,train
+AUD_SYN_0308,What other heritage monuments should I visit near Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0309,What is the best time of day and season to visit Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0310,Can you recommend monuments with similar architecture to Stone Chariot at Vijaya Vittala Temple in India?,MON009,train
+AUD_SYN_0311,Are there museum galleries or sound and light shows at Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0312,What photography vantage point offers the best perspective of Stone Chariot at Vijaya Vittala Temple?,MON009,train
+AUD_SYN_0313,"Based on the image shown, which famous Indian monument am I viewing?",MON009,train
+AUD_SYN_0314,What prominent structural elements are highlighted in this photograph?,MON009,train
+AUD_SYN_0315,What visual cues in this frame identify this specific heritage structure?,MON009,train
+AUD_SYN_0316,Who commissioned or built Taj Mahal?,MON010,train
+AUD_SYN_0317,In which century or time period was Taj Mahal erected?,MON010,train
+AUD_SYN_0318,What dynasty or ruling empire is Taj Mahal associated with?,MON010,train
+AUD_SYN_0319,What major historical event or milestone led to the construction of Taj Mahal?,MON010,train
+AUD_SYN_0320,What architectural style does Taj Mahal represent?,MON010,train
+AUD_SYN_0321,What distinctive design elements or arches characterize Taj Mahal?,MON010,train
+AUD_SYN_0322,How tall are the minarets or towers of Taj Mahal?,MON010,train
+AUD_SYN_0323,Does Taj Mahal incorporate Indo-Islamic or Dravidian features?,MON010,train
+AUD_SYN_0324,Describe the symmetry and layout of Taj Mahal.,MON010,train
+AUD_SYN_0325,In which city and state of India is Taj Mahal located?,MON010,train
+AUD_SYN_0326,What are the approximate geographic coordinates of Taj Mahal?,MON010,train
+AUD_SYN_0327,Which river or water body flows near Taj Mahal?,MON010,train
+AUD_SYN_0328,Is Taj Mahal situated in North India or South India?,MON010,train
+AUD_SYN_0329,What cultural or religious significance does Taj Mahal hold?,MON010,train
+AUD_SYN_0330,Is Taj Mahal recognized as an official UNESCO World Heritage Site?,MON010,train
+AUD_SYN_0331,What festivals or national celebrations are observed at Taj Mahal?,MON010,train
+AUD_SYN_0332,What folklore or legendary stories are associated with Taj Mahal?,MON010,train
+AUD_SYN_0333,Is Taj Mahal dedicated to Greek mythological deities?,MON010,train
+AUD_SYN_0334,How long did it take to complete the construction of Taj Mahal?,MON010,train
+AUD_SYN_0335,How many artisans or workers contributed to the building of Taj Mahal?,MON010,train
+AUD_SYN_0336,What engineering innovations were employed in Taj Mahal?,MON010,train
+AUD_SYN_0337,What foundation techniques were used to support Taj Mahal?,MON010,train
+AUD_SYN_0338,What primary building materials were used in Taj Mahal?,MON010,train
+AUD_SYN_0339,"Was Taj Mahal constructed using white marble, red sandstone, or granite?",MON010,train
+AUD_SYN_0340,Where were the building stones for Taj Mahal quarried from?,MON010,train
+AUD_SYN_0341,Does Taj Mahal feature intricate inlay work or pietra dura?,MON010,train
+AUD_SYN_0342,Is the dome of Taj Mahal coated with synthetic titanium alloy?,MON010,train
+AUD_SYN_0343,What other heritage monuments should I visit near Taj Mahal?,MON010,train
+AUD_SYN_0344,What is the best time of day and season to visit Taj Mahal?,MON010,train
+AUD_SYN_0345,Can you recommend monuments with similar architecture to Taj Mahal in India?,MON010,train
+AUD_SYN_0346,Are there museum galleries or sound and light shows at Taj Mahal?,MON010,train
+AUD_SYN_0347,What photography vantage point offers the best perspective of Taj Mahal?,MON010,train
+AUD_SYN_0348,"Based on the image shown, which famous Indian monument am I viewing?",MON010,train
+AUD_SYN_0349,What prominent structural elements are highlighted in this photograph?,MON010,train
+AUD_SYN_0350,What visual cues in this frame identify this specific heritage structure?,MON010,train
