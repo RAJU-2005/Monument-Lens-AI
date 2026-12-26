@@ -1,9 +1,9 @@
-# MonumentLens AI 2.0
+# MonumentLens AI
 
 > **Every monument has a story.**  
 > *See. Ask. Listen. Explore.*
 
-**MonumentLens AI 2.0** is an end-to-end, voice-interactive **trimodal heritage intelligence system** combining **computer vision**, **speech recognition**, **contrastive multimodal alignment**, **GAN-based data augmentation**, and **evidence-grounded Retrieval-Augmented Generation (RAG)**.
+**MonumentLens AI** is an end-to-end, voice-interactive **trimodal heritage intelligence system** combining **computer vision**, **speech recognition**, **contrastive multimodal alignment**, **GAN-based data augmentation**, and **evidence-grounded Retrieval-Augmented Generation (RAG)**.
 
 Developed as a Multimodal Machine Learning (MML) project at **Vidyashilp University**, the system enables tourists and researchers to photograph Indian heritage monuments, ask spoken or written questions, and receive historically grounded answers with source citations, neural voice playback, and geodesic proximity recommendations.
 
@@ -11,7 +11,7 @@ Developed as a Multimodal Machine Learning (MML) project at **Vidyashilp Univers
 
 ## 🎯 Project Idea & Core Capabilities
 
-Cultural heritage sites often lack accessible, interactive, and historically verified guidance—especially for visitors who prefer voice interaction or want to explore architectural, historical, and material details on the spot. MonumentLens AI 2.0 addresses this by unifying three modalities (**Vision + Text + Speech**) into a single low-latency pipeline designed to run locally on consumer GPU hardware (NVIDIA GeForce RTX 2050, 4.29 GB VRAM):
+Cultural heritage sites often lack accessible, interactive, and historically verified guidance—especially for visitors who prefer voice interaction or want to explore architectural, historical, and material details on the spot. MonumentLens AI addresses this by unifying three modalities (**Vision + Text + Speech**) into a single low-latency pipeline designed to run locally on consumer GPU hardware (NVIDIA GeForce RTX 2050, 4.29 GB VRAM):
 
 - **Visual Monument Recognition:** Identifies 10 iconic Indian heritage monuments from tourist photographs using frozen **CLIP ViT-B/32** (512-d) embeddings and a trained **3-layer Deep MLP** classifier, alongside a zero-shot CLIP baseline with decision-margin uncertainty rejection ($\Delta = 0.08$).
 - **Generative Data Augmentation (AC-GAN):** Trains a class-conditional 2D Convolutional **AC-GAN ($64 \times 64$)** to synthesize 500 diverse monument images while auditing against training-set memorization ($\text{NN-SSIM} < 0.31$).
@@ -24,7 +24,7 @@ Cultural heritage sites often lack accessible, interactive, and historically ver
 
 ## 🔄 Work Process (5-Phase ML Lifecycle)
 
-The project was engineered systematically across **5 sequential phases** documented in **16 executable Jupyter notebooks** (`MonumentLens_AI_V2/notebooks/`):
+The project was engineered systematically across **5 sequential phases** documented in **16 executable Jupyter notebooks** (`MonumentLens_AI/notebooks/`):
 
 | Phase | Focus | Notebooks | Key Deliverables |
 | :--- | :--- | :---: | :--- |
@@ -38,7 +38,7 @@ The project was engineered systematically across **5 sequential phases** documen
 
 ## 📊 Dataset Overview
 
-MonumentLens AI 2.0 integrates a custom-curated **trimodal dataset** (`Dataset/`) covering **10 Indian heritage monuments**:
+MonumentLens AI integrates a custom-curated **trimodal dataset** (`Dataset/`) covering **10 Indian heritage monuments**:
 > *Charminar, Golden Temple (Amritsar), Gol Gumbaz, Hawa Mahal, India Gate, Mysore Palace, Qutub Minar, Red Fort, Stone Chariot (Hampi), and Taj Mahal.*
 
 ### 1. Visual Dataset
@@ -92,7 +92,7 @@ flowchart LR
     end
 ```
 
-### Full-Stack Application Architecture (`MonumentLens_AI_V2/`)
+### Full-Stack Application Architecture (`MonumentLens_AI/`)
 - **Backend (`backend/`):** Python 3.12, **FastAPI**, **Uvicorn**, **PyTorch 2.5.1 (CUDA 12.1)**, HuggingFace Transformers, Sentence-Transformers, PEFT, Librosa, SoundFile, and Edge-TTS. Serves the unified 17-step inference pipeline and analytics endpoints.
 - **Frontend (`frontend/`):** **React 18**, **TypeScript**, **Vite**, **Tailwind CSS**, **Framer Motion**, **Lucide Icons**, and **Leaflet**. Organized into two dedicated workspaces across 12 routes:
   - **Tourist Workspace:** Overview (`/`), Heritage AI Assistant (`/assistant`), Explore Heritage & Leaflet Map (`/explore`), Voice Assistant (`/voice`), Journey History (`/history`).
@@ -133,16 +133,16 @@ MML/
 - **Node.js 18+** (for frontend development/builds)
 
 ### Option 1: One-Click Launcher (Windows)
-Run `MonumentLens_AI_V2/launch_app.bat` (or execute from PowerShell):
+Run `MonumentLens_AI/launch_app.bat` (or execute from PowerShell):
 ```powershell
-cd MonumentLens_AI_V2
+cd MonumentLens_AI
 .\launch_app.bat
 ```
 This validates the Python/Node environments, verifies model checkpoints, builds/serves the frontend, starts FastAPI on `http://127.0.0.1:8000`, and opens the app in your browser.
 
 ### Option 2: Manual Launch
 ```powershell
-cd MonumentLens_AI_V2
+cd MonumentLens_AI
 pip install -r backend/requirements.txt
 python -m uvicorn backend.app.main:app --host 127.0.0.1 --port 8000
 ```
